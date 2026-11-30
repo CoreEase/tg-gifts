@@ -1,0 +1,22 @@
+{
+  "type": "model",
+  "slug": "champagne",
+  "name": "Champagne",
+  "customEmojiId": "5208640486356595835",
+  "rarityPermille": 19,
+  "originalRarityPermille": 20,
+  "rarity": 1.9,
+  "originalRarity": 2,
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/champagne.svg",
+  "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/champagne.tgs",
+  "assets": {
+    "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/champagne.svg",
+    "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/champagne.tgs"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/models/champagne.json"
+}

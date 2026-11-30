@@ -84,6 +84,38 @@
     },
     {
       "type": "backdrop",
+      "slug": "rosewood",
+      "name": "Rosewood",
+      "backdropId": 40,
+      "customEmojiId": "5375125960054043180",
+      "centerColor": 12024439,
+      "edgeColor": 8473682,
+      "patternColor": 5577762,
+      "textColor": 15583949,
+      "hex": {
+        "centerColor": "#b77a77",
+        "edgeColor": "#814c52",
+        "patternColor": "#551c22",
+        "textColor": "#edcacd"
+      },
+      "rarityPermille": 6,
+      "originalRarityPermille": 8,
+      "rarity": 0.6,
+      "originalRarity": 0.8,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b77a77-814c52-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b77a77-814c52-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b77a77-814c52-square.svg"
+      },
+      "gift": {
+        "slug": "resistancedog",
+        "name": "Resistance Dog",
+        "id": "5832279504491381684"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/rosewood.json"
+    },
+    {
+      "type": "backdrop",
       "slug": "burgundy",
       "name": "Burgundy",
       "backdropId": 46,
@@ -241,38 +273,6 @@
         "id": "5832279504491381684"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/ranger-green.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "rosewood",
-      "name": "Rosewood",
-      "backdropId": 40,
-      "customEmojiId": "5375125960054043180",
-      "centerColor": 12024439,
-      "edgeColor": 8473682,
-      "patternColor": 5577762,
-      "textColor": 15583949,
-      "hex": {
-        "centerColor": "#b77a77",
-        "edgeColor": "#814c52",
-        "patternColor": "#551c22",
-        "textColor": "#edcacd"
-      },
-      "rarityPermille": 7,
-      "originalRarityPermille": 8,
-      "rarity": 0.7,
-      "originalRarity": 0.8,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b77a77-814c52-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b77a77-814c52-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b77a77-814c52-square.svg"
-      },
-      "gift": {
-        "slug": "resistancedog",
-        "name": "Resistance Dog",
-        "id": "5832279504491381684"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/rosewood.json"
     },
     {
       "type": "backdrop",
@@ -564,6 +564,70 @@
     },
     {
       "type": "backdrop",
+      "slug": "aquamarine",
+      "name": "Aquamarine",
+      "backdropId": 11,
+      "customEmojiId": "5377657950649214703",
+      "centerColor": 6336917,
+      "edgeColor": 4631476,
+      "patternColor": 221031,
+      "textColor": 13106686,
+      "hex": {
+        "centerColor": "#60b195",
+        "edgeColor": "#46abb4",
+        "patternColor": "#035f67",
+        "textColor": "#c7fdfe"
+      },
+      "rarityPermille": 9,
+      "originalRarityPermille": 12,
+      "rarity": 0.9,
+      "originalRarity": 1.2,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/60b195-46abb4-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/60b195-46abb4-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/60b195-46abb4-square.svg"
+      },
+      "gift": {
+        "slug": "resistancedog",
+        "name": "Resistance Dog",
+        "id": "5832279504491381684"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/aquamarine.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "chestnut",
+      "name": "Chestnut",
+      "backdropId": 58,
+      "customEmojiId": "5375124757463201258",
+      "centerColor": 12480340,
+      "edgeColor": 10045496,
+      "patternColor": 6296840,
+      "textColor": 16697017,
+      "hex": {
+        "centerColor": "#be6f54",
+        "edgeColor": "#994838",
+        "patternColor": "#601508",
+        "textColor": "#fec6b9"
+      },
+      "rarityPermille": 9,
+      "originalRarityPermille": 10,
+      "rarity": 0.9,
+      "originalRarity": 1,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/be6f54-994838-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/be6f54-994838-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/be6f54-994838-square.svg"
+      },
+      "gift": {
+        "slug": "resistancedog",
+        "name": "Resistance Dog",
+        "id": "5832279504491381684"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/chestnut.json"
+    },
+    {
+      "type": "backdrop",
       "slug": "coral-red",
       "name": "Coral Red",
       "backdropId": 25,
@@ -820,38 +884,6 @@
     },
     {
       "type": "backdrop",
-      "slug": "aquamarine",
-      "name": "Aquamarine",
-      "backdropId": 11,
-      "customEmojiId": "5377657950649214703",
-      "centerColor": 6336917,
-      "edgeColor": 4631476,
-      "patternColor": 221031,
-      "textColor": 13106686,
-      "hex": {
-        "centerColor": "#60b195",
-        "edgeColor": "#46abb4",
-        "patternColor": "#035f67",
-        "textColor": "#c7fdfe"
-      },
-      "rarityPermille": 10,
-      "originalRarityPermille": 12,
-      "rarity": 1,
-      "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/60b195-46abb4-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/60b195-46abb4-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/60b195-46abb4-square.svg"
-      },
-      "gift": {
-        "slug": "resistancedog",
-        "name": "Resistance Dog",
-        "id": "5832279504491381684"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/aquamarine.json"
-    },
-    {
-      "type": "backdrop",
       "slug": "carrot-juice",
       "name": "Carrot Juice",
       "backdropId": 24,
@@ -881,38 +913,6 @@
         "id": "5832279504491381684"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/carrot-juice.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "chestnut",
-      "name": "Chestnut",
-      "backdropId": 58,
-      "customEmojiId": "5375124757463201258",
-      "centerColor": 12480340,
-      "edgeColor": 10045496,
-      "patternColor": 6296840,
-      "textColor": 16697017,
-      "hex": {
-        "centerColor": "#be6f54",
-        "edgeColor": "#994838",
-        "patternColor": "#601508",
-        "textColor": "#fec6b9"
-      },
-      "rarityPermille": 10,
-      "originalRarityPermille": 10,
-      "rarity": 1,
-      "originalRarity": 1,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/be6f54-994838-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/be6f54-994838-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/be6f54-994838-square.svg"
-      },
-      "gift": {
-        "slug": "resistancedog",
-        "name": "Resistance Dog",
-        "id": "5832279504491381684"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/chestnut.json"
     },
     {
       "type": "backdrop",
@@ -1524,67 +1524,35 @@
     },
     {
       "type": "backdrop",
-      "slug": "gunship-green",
-      "name": "Gunship Green",
-      "backdropId": 62,
-      "customEmojiId": "5375121566302501587",
-      "centerColor": 5605989,
-      "edgeColor": 4023895,
-      "patternColor": 468509,
-      "textColor": 11919572,
+      "slug": "carmine",
+      "name": "Carmine",
+      "backdropId": 77,
+      "customEmojiId": "5375573362502298464",
+      "centerColor": 14702410,
+      "edgeColor": 11024443,
+      "patternColor": 5177600,
+      "textColor": 16758701,
       "hex": {
-        "centerColor": "#558a65",
-        "edgeColor": "#3d6657",
-        "patternColor": "#07261d",
-        "textColor": "#b5e0d4"
+        "centerColor": "#e0574a",
+        "edgeColor": "#a8383b",
+        "patternColor": "#4f0100",
+        "textColor": "#ffb7ad"
       },
-      "rarityPermille": 13,
-      "originalRarityPermille": 15,
-      "rarity": 1.3,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/558a65-3d6657-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/558a65-3d6657-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/558a65-3d6657-square.svg"
-      },
-      "gift": {
-        "slug": "resistancedog",
-        "name": "Resistance Dog",
-        "id": "5832279504491381684"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/gunship-green.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "persimmon",
-      "name": "Persimmon",
-      "backdropId": 26,
-      "customEmojiId": "5377611079671113314",
-      "centerColor": 15181658,
-      "edgeColor": 12937055,
-      "patternColor": 11341312,
-      "textColor": 16770263,
-      "hex": {
-        "centerColor": "#e7a75a",
-        "edgeColor": "#c5675f",
-        "patternColor": "#ad0e00",
-        "textColor": "#ffe4d7"
-      },
-      "rarityPermille": 13,
+      "rarityPermille": 14,
       "originalRarityPermille": 12,
-      "rarity": 1.3,
+      "rarity": 1.4,
       "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e7a75a-c5675f-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e0574a-a8383b-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e7a75a-c5675f-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e7a75a-c5675f-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e0574a-a8383b-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e0574a-a8383b-square.svg"
       },
       "gift": {
         "slug": "resistancedog",
         "name": "Resistance Dog",
         "id": "5832279504491381684"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/persimmon.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/carmine.json"
     },
     {
       "type": "backdrop",
@@ -1684,35 +1652,35 @@
     },
     {
       "type": "backdrop",
-      "slug": "indigo-dye",
-      "name": "Indigo Dye",
-      "backdropId": 47,
-      "customEmojiId": "5375159374899604169",
-      "centerColor": 5470609,
-      "edgeColor": 4285561,
-      "patternColor": 203561,
-      "textColor": 12770542,
+      "slug": "gunship-green",
+      "name": "Gunship Green",
+      "backdropId": 62,
+      "customEmojiId": "5375121566302501587",
+      "centerColor": 5605989,
+      "edgeColor": 4023895,
+      "patternColor": 468509,
+      "textColor": 11919572,
       "hex": {
-        "centerColor": "#537991",
-        "edgeColor": "#416479",
-        "patternColor": "#031b29",
-        "textColor": "#c2dcee"
+        "centerColor": "#558a65",
+        "edgeColor": "#3d6657",
+        "patternColor": "#07261d",
+        "textColor": "#b5e0d4"
       },
       "rarityPermille": 14,
       "originalRarityPermille": 15,
       "rarity": 1.4,
       "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/537991-416479-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/558a65-3d6657-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/537991-416479-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/537991-416479-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/558a65-3d6657-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/558a65-3d6657-square.svg"
       },
       "gift": {
         "slug": "resistancedog",
         "name": "Resistance Dog",
         "id": "5832279504491381684"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/indigo-dye.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/gunship-green.json"
     },
     {
       "type": "backdrop",
@@ -1745,6 +1713,38 @@
         "id": "5832279504491381684"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/moonstone.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "persimmon",
+      "name": "Persimmon",
+      "backdropId": 26,
+      "customEmojiId": "5377611079671113314",
+      "centerColor": 15181658,
+      "edgeColor": 12937055,
+      "patternColor": 11341312,
+      "textColor": 16770263,
+      "hex": {
+        "centerColor": "#e7a75a",
+        "edgeColor": "#c5675f",
+        "patternColor": "#ad0e00",
+        "textColor": "#ffe4d7"
+      },
+      "rarityPermille": 14,
+      "originalRarityPermille": 12,
+      "rarity": 1.4,
+      "originalRarity": 1.2,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e7a75a-c5675f-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e7a75a-c5675f-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e7a75a-c5675f-square.svg"
+      },
+      "gift": {
+        "slug": "resistancedog",
+        "name": "Resistance Dog",
+        "id": "5832279504491381684"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/persimmon.json"
     },
     {
       "type": "backdrop",
@@ -1812,35 +1812,67 @@
     },
     {
       "type": "backdrop",
-      "slug": "carmine",
-      "name": "Carmine",
-      "backdropId": 77,
-      "customEmojiId": "5375573362502298464",
-      "centerColor": 14702410,
-      "edgeColor": 11024443,
-      "patternColor": 5177600,
-      "textColor": 16758701,
+      "slug": "indigo-dye",
+      "name": "Indigo Dye",
+      "backdropId": 47,
+      "customEmojiId": "5375159374899604169",
+      "centerColor": 5470609,
+      "edgeColor": 4285561,
+      "patternColor": 203561,
+      "textColor": 12770542,
       "hex": {
-        "centerColor": "#e0574a",
-        "edgeColor": "#a8383b",
-        "patternColor": "#4f0100",
-        "textColor": "#ffb7ad"
+        "centerColor": "#537991",
+        "edgeColor": "#416479",
+        "patternColor": "#031b29",
+        "textColor": "#c2dcee"
       },
       "rarityPermille": 15,
-      "originalRarityPermille": 12,
+      "originalRarityPermille": 15,
       "rarity": 1.5,
-      "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e0574a-a8383b-square.svg",
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/537991-416479-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e0574a-a8383b-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e0574a-a8383b-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/537991-416479-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/537991-416479-square.svg"
       },
       "gift": {
         "slug": "resistancedog",
         "name": "Resistance Dog",
         "id": "5832279504491381684"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/carmine.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/indigo-dye.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "marine-blue",
+      "name": "Marine Blue",
+      "backdropId": 60,
+      "customEmojiId": "5375439277918288314",
+      "centerColor": 5138588,
+      "edgeColor": 3885946,
+      "patternColor": 67617,
+      "textColor": 12307442,
+      "hex": {
+        "centerColor": "#4e689c",
+        "edgeColor": "#3b4b7a",
+        "patternColor": "#010821",
+        "textColor": "#bbcbf2"
+      },
+      "rarityPermille": 15,
+      "originalRarityPermille": 14,
+      "rarity": 1.5,
+      "originalRarity": 1.4,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-square.svg"
+      },
+      "gift": {
+        "slug": "resistancedog",
+        "name": "Resistance Dog",
+        "id": "5832279504491381684"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/marine-blue.json"
     },
     {
       "type": "backdrop",
@@ -1940,70 +1972,6 @@
     },
     {
       "type": "backdrop",
-      "slug": "fandango",
-      "name": "Fandango",
-      "backdropId": 30,
-      "customEmojiId": "5377665664410477598",
-      "centerColor": 14846646,
-      "edgeColor": 10770571,
-      "patternColor": 9307470,
-      "textColor": 16762859,
-      "hex": {
-        "centerColor": "#e28ab6",
-        "edgeColor": "#a4588b",
-        "patternColor": "#8e054e",
-        "textColor": "#ffc7eb"
-      },
-      "rarityPermille": 16,
-      "originalRarityPermille": 15,
-      "rarity": 1.6,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e28ab6-a4588b-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e28ab6-a4588b-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e28ab6-a4588b-square.svg"
-      },
-      "gift": {
-        "slug": "resistancedog",
-        "name": "Resistance Dog",
-        "id": "5832279504491381684"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/fandango.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "marine-blue",
-      "name": "Marine Blue",
-      "backdropId": 60,
-      "customEmojiId": "5375439277918288314",
-      "centerColor": 5138588,
-      "edgeColor": 3885946,
-      "patternColor": 67617,
-      "textColor": 12307442,
-      "hex": {
-        "centerColor": "#4e689c",
-        "edgeColor": "#3b4b7a",
-        "patternColor": "#010821",
-        "textColor": "#bbcbf2"
-      },
-      "rarityPermille": 16,
-      "originalRarityPermille": 14,
-      "rarity": 1.6,
-      "originalRarity": 1.4,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-square.svg"
-      },
-      "gift": {
-        "slug": "resistancedog",
-        "name": "Resistance Dog",
-        "id": "5832279504491381684"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/marine-blue.json"
-    },
-    {
-      "type": "backdrop",
       "slug": "amber",
       "name": "Amber",
       "backdropId": 21,
@@ -2065,6 +2033,38 @@
         "id": "5832279504491381684"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/electric-purple.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "fandango",
+      "name": "Fandango",
+      "backdropId": 30,
+      "customEmojiId": "5377665664410477598",
+      "centerColor": 14846646,
+      "edgeColor": 10770571,
+      "patternColor": 9307470,
+      "textColor": 16762859,
+      "hex": {
+        "centerColor": "#e28ab6",
+        "edgeColor": "#a4588b",
+        "patternColor": "#8e054e",
+        "textColor": "#ffc7eb"
+      },
+      "rarityPermille": 17,
+      "originalRarityPermille": 15,
+      "rarity": 1.7,
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e28ab6-a4588b-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e28ab6-a4588b-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/e28ab6-a4588b-square.svg"
+      },
+      "gift": {
+        "slug": "resistancedog",
+        "name": "Resistance Dog",
+        "id": "5832279504491381684"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/fandango.json"
     },
     {
       "type": "backdrop",
@@ -2292,38 +2292,6 @@
     },
     {
       "type": "backdrop",
-      "slug": "sky-blue",
-      "name": "Sky Blue",
-      "backdropId": 8,
-      "customEmojiId": "5375428136773120397",
-      "centerColor": 5813448,
-      "edgeColor": 5475266,
-      "patternColor": 483483,
-      "textColor": 13494525,
-      "hex": {
-        "centerColor": "#58b4c8",
-        "edgeColor": "#538bc2",
-        "patternColor": "#07609b",
-        "textColor": "#cde8fd"
-      },
-      "rarityPermille": 18,
-      "originalRarityPermille": 18,
-      "rarity": 1.8,
-      "originalRarity": 1.8,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58b4c8-538bc2-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58b4c8-538bc2-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58b4c8-538bc2-square.svg"
-      },
-      "gift": {
-        "slug": "resistancedog",
-        "name": "Resistance Dog",
-        "id": "5832279504491381684"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/sky-blue.json"
-    },
-    {
-      "type": "backdrop",
       "slug": "steel-grey",
       "name": "Steel Grey",
       "backdropId": 44,
@@ -2452,6 +2420,38 @@
     },
     {
       "type": "backdrop",
+      "slug": "sky-blue",
+      "name": "Sky Blue",
+      "backdropId": 8,
+      "customEmojiId": "5375428136773120397",
+      "centerColor": 5813448,
+      "edgeColor": 5475266,
+      "patternColor": 483483,
+      "textColor": 13494525,
+      "hex": {
+        "centerColor": "#58b4c8",
+        "edgeColor": "#538bc2",
+        "patternColor": "#07609b",
+        "textColor": "#cde8fd"
+      },
+      "rarityPermille": 19,
+      "originalRarityPermille": 18,
+      "rarity": 1.9,
+      "originalRarity": 1.8,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58b4c8-538bc2-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58b4c8-538bc2-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58b4c8-538bc2-square.svg"
+      },
+      "gift": {
+        "slug": "resistancedog",
+        "name": "Resistance Dog",
+        "id": "5832279504491381684"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/backdrops/sky-blue.json"
+    },
+    {
+      "type": "backdrop",
       "slug": "ivory-white",
       "name": "Ivory White",
       "backdropId": 41,
@@ -2498,9 +2498,9 @@
         "patternColor": "#04080a",
         "textColor": "#b6c5cc"
       },
-      "rarityPermille": 24,
+      "rarityPermille": 25,
       "originalRarityPermille": 18,
-      "rarity": 2.4,
+      "rarity": 2.5,
       "originalRarity": 1.8,
       "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4c5d63-2f3b42-square.svg",
       "assets": {
@@ -2530,9 +2530,9 @@
         "patternColor": "#6c6868",
         "textColor": "#8c8f91"
       },
-      "rarityPermille": 27,
+      "rarityPermille": 26,
       "originalRarityPermille": 20,
-      "rarity": 2.7,
+      "rarity": 2.6,
       "originalRarity": 2,
       "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/363738-0e0f0f-square.svg",
       "assets": {

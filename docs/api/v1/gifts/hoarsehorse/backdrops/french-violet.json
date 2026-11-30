@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "french-violet",
+  "name": "French Violet",
+  "backdropId": 79,
+  "customEmojiId": "5377583218218262703",
+  "centerColor": 12738790,
+  "edgeColor": 9522905,
+  "patternColor": 4850058,
+  "textColor": 15452159,
+  "hex": {
+    "centerColor": "#c260e6",
+    "edgeColor": "#914ed9",
+    "patternColor": "#4a018a",
+    "textColor": "#ebc7ff"
+  },
+  "rarityPermille": 12,
+  "originalRarityPermille": 10,
+  "rarity": 1.2,
+  "originalRarity": 1,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/c260e6-914ed9-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/c260e6-914ed9-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/c260e6-914ed9-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/french-violet.json"
+}

@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "pure-gold",
+  "name": "Pure Gold",
+  "backdropId": 20,
+  "customEmojiId": "5377566347586724653",
+  "centerColor": 13413185,
+  "edgeColor": 9993010,
+  "patternColor": 7355392,
+  "textColor": 16770475,
+  "hex": {
+    "centerColor": "#ccab41",
+    "edgeColor": "#987b32",
+    "patternColor": "#703c00",
+    "textColor": "#ffe5ab"
+  },
+  "rarityPermille": 15,
+  "originalRarityPermille": 15,
+  "rarity": 1.5,
+  "originalRarity": 1.5,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ccab41-987b32-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ccab41-987b32-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ccab41-987b32-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/pure-gold.json"
+}

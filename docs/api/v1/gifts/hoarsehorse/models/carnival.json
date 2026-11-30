@@ -1,0 +1,22 @@
+{
+  "type": "model",
+  "slug": "carnival",
+  "name": "Carnival",
+  "customEmojiId": "5210826594645487174",
+  "rarityPermille": 25,
+  "originalRarityPermille": 30,
+  "rarity": 2.5,
+  "originalRarity": 3,
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/carnival.svg",
+  "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/carnival.tgs",
+  "assets": {
+    "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/carnival.svg",
+    "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/carnival.tgs"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/models/carnival.json"
+}

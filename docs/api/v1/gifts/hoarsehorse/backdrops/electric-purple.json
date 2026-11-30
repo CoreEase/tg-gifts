@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "electric-purple",
+  "name": "Electric Purple",
+  "backdropId": 1,
+  "customEmojiId": "5375123176915234503",
+  "centerColor": 13267142,
+  "edgeColor": 9855700,
+  "patternColor": 6426548,
+  "textColor": 15453951,
+  "hex": {
+    "centerColor": "#ca70c6",
+    "edgeColor": "#9662d4",
+    "patternColor": "#620fb4",
+    "textColor": "#ebceff"
+  },
+  "rarityPermille": 11,
+  "originalRarityPermille": 12,
+  "rarity": 1.1,
+  "originalRarity": 1.2,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ca70c6-9662d4-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ca70c6-9662d4-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ca70c6-9662d4-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/electric-purple.json"
+}

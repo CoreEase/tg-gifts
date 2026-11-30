@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "sky-blue",
+  "name": "Sky Blue",
+  "backdropId": 8,
+  "customEmojiId": "5375428136773120397",
+  "centerColor": 5813448,
+  "edgeColor": 5475266,
+  "patternColor": 483483,
+  "textColor": 13494525,
+  "hex": {
+    "centerColor": "#58b4c8",
+    "edgeColor": "#538bc2",
+    "patternColor": "#07609b",
+    "textColor": "#cde8fd"
+  },
+  "rarityPermille": 16,
+  "originalRarityPermille": 15,
+  "rarity": 1.6,
+  "originalRarity": 1.5,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58b4c8-538bc2-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58b4c8-538bc2-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58b4c8-538bc2-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/sky-blue.json"
+}

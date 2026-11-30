@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "ranger-green",
+  "name": "Ranger Green",
+  "backdropId": 66,
+  "customEmojiId": "5375074549295510665",
+  "centerColor": 6256713,
+  "edgeColor": 3952443,
+  "patternColor": 1057289,
+  "textColor": 12043445,
+  "hex": {
+    "centerColor": "#5f7849",
+    "edgeColor": "#3c4f3b",
+    "patternColor": "#102209",
+    "textColor": "#b7c4b5"
+  },
+  "rarityPermille": 9,
+  "originalRarityPermille": 12,
+  "rarity": 0.9,
+  "originalRarity": 1.2,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5f7849-3c4f3b-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5f7849-3c4f3b-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5f7849-3c4f3b-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/ranger-green.json"
+}

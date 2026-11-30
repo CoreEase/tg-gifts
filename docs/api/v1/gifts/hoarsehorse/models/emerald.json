@@ -1,0 +1,22 @@
+{
+  "type": "model",
+  "slug": "emerald",
+  "name": "Emerald",
+  "customEmojiId": "5210834390011127668",
+  "rarityPermille": 11,
+  "originalRarityPermille": 10,
+  "rarity": 1.1,
+  "originalRarity": 1,
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/emerald.svg",
+  "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/emerald.tgs",
+  "assets": {
+    "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/emerald.svg",
+    "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/emerald.tgs"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/models/emerald.json"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "model",
+  "slug": "totem",
+  "name": "Totem",
+  "customEmojiId": "5208723203131750309",
+  "rarityPermille": 28,
+  "originalRarityPermille": 35,
+  "rarity": 2.8,
+  "originalRarity": 3.5,
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/totem.svg",
+  "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/totem.tgs",
+  "assets": {
+    "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/totem.svg",
+    "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/totem.tgs"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/models/totem.json"
+}

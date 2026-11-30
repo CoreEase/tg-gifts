@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "gunmetal",
+  "name": "Gunmetal",
+  "backdropId": 69,
+  "customEmojiId": "5375182267075292360",
+  "centerColor": 5004643,
+  "edgeColor": 3095362,
+  "patternColor": 264202,
+  "textColor": 11978188,
+  "hex": {
+    "centerColor": "#4c5d63",
+    "edgeColor": "#2f3b42",
+    "patternColor": "#04080a",
+    "textColor": "#b6c5cc"
+  },
+  "rarityPermille": 15,
+  "originalRarityPermille": 12,
+  "rarity": 1.5,
+  "originalRarity": 1.2,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4c5d63-2f3b42-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4c5d63-2f3b42-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4c5d63-2f3b42-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/gunmetal.json"
+}

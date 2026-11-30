@@ -1,0 +1,22 @@
+{
+  "type": "model",
+  "slug": "kintsugi",
+  "name": "Kintsugi",
+  "customEmojiId": "5210833827370416009",
+  "rarityPermille": 13,
+  "originalRarityPermille": 15,
+  "rarity": 1.3,
+  "originalRarity": 1.5,
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/kintsugi.svg",
+  "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/kintsugi.tgs",
+  "assets": {
+    "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/kintsugi.svg",
+    "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/kintsugi.tgs"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/models/kintsugi.json"
+}

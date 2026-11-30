@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "pacific-cyan",
+  "name": "Pacific Cyan",
+  "backdropId": 10,
+  "customEmojiId": "5375176666437938248",
+  "centerColor": 5947046,
+  "edgeColor": 4036026,
+  "patternColor": 156813,
+  "textColor": 11988991,
+  "hex": {
+    "centerColor": "#5abea6",
+    "edgeColor": "#3d95ba",
+    "patternColor": "#02648d",
+    "textColor": "#b6efff"
+  },
+  "rarityPermille": 11,
+  "originalRarityPermille": 10,
+  "rarity": 1.1,
+  "originalRarity": 1,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5abea6-3d95ba-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5abea6-3d95ba-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5abea6-3d95ba-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/pacific-cyan.json"
+}

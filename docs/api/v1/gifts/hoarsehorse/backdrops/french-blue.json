@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "french-blue",
+  "name": "French Blue",
+  "backdropId": 54,
+  "customEmojiId": "5375333269535485469",
+  "centerColor": 6069188,
+  "edgeColor": 3634074,
+  "patternColor": 473948,
+  "textColor": 12706809,
+  "hex": {
+    "centerColor": "#5c9bc4",
+    "edgeColor": "#37739a",
+    "patternColor": "#073b5c",
+    "textColor": "#c1e3f9"
+  },
+  "rarityPermille": 11,
+  "originalRarityPermille": 15,
+  "rarity": 1.1,
+  "originalRarity": 1.5,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c9bc4-37739a-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c9bc4-37739a-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c9bc4-37739a-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/french-blue.json"
+}

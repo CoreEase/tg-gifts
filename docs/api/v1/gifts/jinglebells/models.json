@@ -2278,28 +2278,6 @@
     },
     {
       "type": "model",
-      "slug": "solid-gold",
-      "name": "Solid Gold",
-      "customEmojiId": "5247057237947476835",
-      "rarityPermille": 9,
-      "originalRarityPermille": 9,
-      "rarity": 0.9,
-      "originalRarity": 0.9,
-      "gift": {
-        "slug": "jinglebells",
-        "name": "Jingle Bells",
-        "id": "6001473264306619020"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/solid-gold.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/solid-gold.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/solid-gold.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/solid-gold.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/solid-gold.json"
-    },
-    {
-      "type": "model",
       "slug": "tulip-time",
       "name": "Tulip Time",
       "customEmojiId": "5249320178906326598",
@@ -2363,6 +2341,50 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/hypno-swirl.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/hypno-swirl.json"
+    },
+    {
+      "type": "model",
+      "slug": "peppermint",
+      "name": "Peppermint",
+      "customEmojiId": "5249444702893139596",
+      "rarityPermille": 10,
+      "originalRarityPermille": 12,
+      "rarity": 1,
+      "originalRarity": 1.2,
+      "gift": {
+        "slug": "jinglebells",
+        "name": "Jingle Bells",
+        "id": "6001473264306619020"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/peppermint.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/peppermint.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/peppermint.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/peppermint.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/peppermint.json"
+    },
+    {
+      "type": "model",
+      "slug": "solid-gold",
+      "name": "Solid Gold",
+      "customEmojiId": "5247057237947476835",
+      "rarityPermille": 10,
+      "originalRarityPermille": 9,
+      "rarity": 1,
+      "originalRarity": 0.9,
+      "gift": {
+        "slug": "jinglebells",
+        "name": "Jingle Bells",
+        "id": "6001473264306619020"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/solid-gold.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/solid-gold.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/solid-gold.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/solid-gold.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/solid-gold.json"
     },
     {
       "type": "model",
@@ -2473,28 +2495,6 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/magnet.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/magnet.json"
-    },
-    {
-      "type": "model",
-      "slug": "peppermint",
-      "name": "Peppermint",
-      "customEmojiId": "5249444702893139596",
-      "rarityPermille": 11,
-      "originalRarityPermille": 12,
-      "rarity": 1.1,
-      "originalRarity": 1.2,
-      "gift": {
-        "slug": "jinglebells",
-        "name": "Jingle Bells",
-        "id": "6001473264306619020"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/peppermint.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/peppermint.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/peppermint.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/peppermint.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/peppermint.json"
     },
     {
       "type": "model",

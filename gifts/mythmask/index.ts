@@ -514,18 +514,6 @@ export const models = [
     }
   },
   {
-    "name": "First Dog",
-    "customEmojiId": "5418256833389311734",
-    "rarityPermille": 2,
-    "originalRarityPermille": 2,
-    "rarity": 0.2,
-    "originalRarity": 0.2,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/first-dog.svg",
-      "tgs": "gifts/mythmask/assets/models/first-dog.tgs"
-    }
-  },
-  {
     "name": "Hannibal",
     "customEmojiId": "5418010027388613296",
     "rarityPermille": 2,
@@ -559,18 +547,6 @@ export const models = [
     "assets": {
       "svg": "gifts/mythmask/assets/models/iron-maiden.svg",
       "tgs": "gifts/mythmask/assets/models/iron-maiden.tgs"
-    }
-  },
-  {
-    "name": "Kitsune",
-    "customEmojiId": "5417913725631901313",
-    "rarityPermille": 2,
-    "originalRarityPermille": 2,
-    "rarity": 0.2,
-    "originalRarity": 0.2,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/kitsune.svg",
-      "tgs": "gifts/mythmask/assets/models/kitsune.tgs"
     }
   },
   {
@@ -694,6 +670,18 @@ export const models = [
     }
   },
   {
+    "name": "First Dog",
+    "customEmojiId": "5418256833389311734",
+    "rarityPermille": 3,
+    "originalRarityPermille": 2,
+    "rarity": 0.3,
+    "originalRarity": 0.2,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/first-dog.svg",
+      "tgs": "gifts/mythmask/assets/models/first-dog.tgs"
+    }
+  },
+  {
     "name": "Kinkster",
     "customEmojiId": "5418352495195892194",
     "rarityPermille": 3,
@@ -703,6 +691,18 @@ export const models = [
     "assets": {
       "svg": "gifts/mythmask/assets/models/kinkster.svg",
       "tgs": "gifts/mythmask/assets/models/kinkster.tgs"
+    }
+  },
+  {
+    "name": "Kitsune",
+    "customEmojiId": "5417913725631901313",
+    "rarityPermille": 3,
+    "originalRarityPermille": 2,
+    "rarity": 0.3,
+    "originalRarity": 0.2,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/kitsune.svg",
+      "tgs": "gifts/mythmask/assets/models/kitsune.tgs"
     }
   },
   {
@@ -742,6 +742,18 @@ export const models = [
     }
   },
   {
+    "name": "Thunderbolt",
+    "customEmojiId": "5418366848976595962",
+    "rarityPermille": 4,
+    "originalRarityPermille": 5,
+    "rarity": 0.4,
+    "originalRarity": 0.5,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/thunderbolt.svg",
+      "tgs": "gifts/mythmask/assets/models/thunderbolt.tgs"
+    }
+  },
+  {
     "name": "Alien Visitor",
     "customEmojiId": "5417919725701214863",
     "rarityPermille": 5,
@@ -763,18 +775,6 @@ export const models = [
     "assets": {
       "svg": "gifts/mythmask/assets/models/azure-oracle.svg",
       "tgs": "gifts/mythmask/assets/models/azure-oracle.tgs"
-    }
-  },
-  {
-    "name": "Death Skull",
-    "customEmojiId": "5417832280167067534",
-    "rarityPermille": 5,
-    "originalRarityPermille": 5,
-    "rarity": 0.5,
-    "originalRarity": 0.5,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/death-skull.svg",
-      "tgs": "gifts/mythmask/assets/models/death-skull.tgs"
     }
   },
   {
@@ -838,18 +838,6 @@ export const models = [
     }
   },
   {
-    "name": "Thunderbolt",
-    "customEmojiId": "5418366848976595962",
-    "rarityPermille": 5,
-    "originalRarityPermille": 5,
-    "rarity": 0.5,
-    "originalRarity": 0.5,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/thunderbolt.svg",
-      "tgs": "gifts/mythmask/assets/models/thunderbolt.tgs"
-    }
-  },
-  {
     "name": "Wolf Skull",
     "customEmojiId": "5417993577663867752",
     "rarityPermille": 5,
@@ -874,6 +862,18 @@ export const models = [
     }
   },
   {
+    "name": "Death Skull",
+    "customEmojiId": "5417832280167067534",
+    "rarityPermille": 6,
+    "originalRarityPermille": 5,
+    "rarity": 0.6,
+    "originalRarity": 0.5,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/death-skull.svg",
+      "tgs": "gifts/mythmask/assets/models/death-skull.tgs"
+    }
+  },
+  {
     "name": "Little Ghost",
     "customEmojiId": "5417873589162520758",
     "rarityPermille": 6,
@@ -883,6 +883,18 @@ export const models = [
     "assets": {
       "svg": "gifts/mythmask/assets/models/little-ghost.svg",
       "tgs": "gifts/mythmask/assets/models/little-ghost.tgs"
+    }
+  },
+  {
+    "name": "Iron Thorn",
+    "customEmojiId": "5418150816416572828",
+    "rarityPermille": 7,
+    "originalRarityPermille": 10,
+    "rarity": 0.7,
+    "originalRarity": 1,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/iron-thorn.svg",
+      "tgs": "gifts/mythmask/assets/models/iron-thorn.tgs"
     }
   },
   {
@@ -922,15 +934,15 @@ export const models = [
     }
   },
   {
-    "name": "Iron Thorn",
-    "customEmojiId": "5418150816416572828",
+    "name": "Grey Matter",
+    "customEmojiId": "5417922603329301325",
     "rarityPermille": 8,
     "originalRarityPermille": 10,
     "rarity": 0.8,
     "originalRarity": 1,
     "assets": {
-      "svg": "gifts/mythmask/assets/models/iron-thorn.svg",
-      "tgs": "gifts/mythmask/assets/models/iron-thorn.tgs"
+      "svg": "gifts/mythmask/assets/models/grey-matter.svg",
+      "tgs": "gifts/mythmask/assets/models/grey-matter.tgs"
     }
   },
   {
@@ -1027,30 +1039,6 @@ export const models = [
     "assets": {
       "svg": "gifts/mythmask/assets/models/dark-skull.svg",
       "tgs": "gifts/mythmask/assets/models/dark-skull.tgs"
-    }
-  },
-  {
-    "name": "Dragon Dance",
-    "customEmojiId": "5418338287444076748",
-    "rarityPermille": 9,
-    "originalRarityPermille": 10,
-    "rarity": 0.9,
-    "originalRarity": 1,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/dragon-dance.svg",
-      "tgs": "gifts/mythmask/assets/models/dragon-dance.tgs"
-    }
-  },
-  {
-    "name": "Grey Matter",
-    "customEmojiId": "5417922603329301325",
-    "rarityPermille": 9,
-    "originalRarityPermille": 10,
-    "rarity": 0.9,
-    "originalRarity": 1,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/grey-matter.svg",
-      "tgs": "gifts/mythmask/assets/models/grey-matter.tgs"
     }
   },
   {
@@ -1162,6 +1150,18 @@ export const models = [
     }
   },
   {
+    "name": "Dragon Dance",
+    "customEmojiId": "5418338287444076748",
+    "rarityPermille": 10,
+    "originalRarityPermille": 10,
+    "rarity": 1,
+    "originalRarity": 1,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/dragon-dance.svg",
+      "tgs": "gifts/mythmask/assets/models/dragon-dance.tgs"
+    }
+  },
+  {
     "name": "Medusa",
     "customEmojiId": "5418332957389663832",
     "rarityPermille": 10,
@@ -1195,6 +1195,18 @@ export const models = [
     "assets": {
       "svg": "gifts/mythmask/assets/models/pink-cupid.svg",
       "tgs": "gifts/mythmask/assets/models/pink-cupid.tgs"
+    }
+  },
+  {
+    "name": "Tiki Mana",
+    "customEmojiId": "5417979326962378353",
+    "rarityPermille": 10,
+    "originalRarityPermille": 15,
+    "rarity": 1,
+    "originalRarity": 1.5,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/tiki-mana.svg",
+      "tgs": "gifts/mythmask/assets/models/tiki-mana.tgs"
     }
   },
   {
@@ -1234,15 +1246,27 @@ export const models = [
     }
   },
   {
-    "name": "Tiki Mana",
-    "customEmojiId": "5417979326962378353",
+    "name": "Weld Master",
+    "customEmojiId": "5427136626734181045",
     "rarityPermille": 11,
-    "originalRarityPermille": 15,
+    "originalRarityPermille": 20,
     "rarity": 1.1,
+    "originalRarity": 2,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/weld-master.svg",
+      "tgs": "gifts/mythmask/assets/models/weld-master.tgs"
+    }
+  },
+  {
+    "name": "Area 51",
+    "customEmojiId": "5417943287891799402",
+    "rarityPermille": 12,
+    "originalRarityPermille": 15,
+    "rarity": 1.2,
     "originalRarity": 1.5,
     "assets": {
-      "svg": "gifts/mythmask/assets/models/tiki-mana.svg",
-      "tgs": "gifts/mythmask/assets/models/tiki-mana.tgs"
+      "svg": "gifts/mythmask/assets/models/area-51.svg",
+      "tgs": "gifts/mythmask/assets/models/area-51.tgs"
     }
   },
   {
@@ -1267,6 +1291,18 @@ export const models = [
     "assets": {
       "svg": "gifts/mythmask/assets/models/crimson-face.svg",
       "tgs": "gifts/mythmask/assets/models/crimson-face.tgs"
+    }
+  },
+  {
+    "name": "Cuban Pete",
+    "customEmojiId": "5418208553661934373",
+    "rarityPermille": 12,
+    "originalRarityPermille": 15,
+    "rarity": 1.2,
+    "originalRarity": 1.5,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/cuban-pete.svg",
+      "tgs": "gifts/mythmask/assets/models/cuban-pete.tgs"
     }
   },
   {
@@ -1354,6 +1390,30 @@ export const models = [
     }
   },
   {
+    "name": "Sea Dragon",
+    "customEmojiId": "5418365775234772273",
+    "rarityPermille": 12,
+    "originalRarityPermille": 15,
+    "rarity": 1.2,
+    "originalRarity": 1.5,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/sea-dragon.svg",
+      "tgs": "gifts/mythmask/assets/models/sea-dragon.tgs"
+    }
+  },
+  {
+    "name": "Third Eye",
+    "customEmojiId": "5417985919737186649",
+    "rarityPermille": 12,
+    "originalRarityPermille": 15,
+    "rarity": 1.2,
+    "originalRarity": 1.5,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/third-eye.svg",
+      "tgs": "gifts/mythmask/assets/models/third-eye.tgs"
+    }
+  },
+  {
     "name": "Uni Dream",
     "customEmojiId": "5417918626189586445",
     "rarityPermille": 12,
@@ -1366,30 +1426,6 @@ export const models = [
     }
   },
   {
-    "name": "Weld Master",
-    "customEmojiId": "5427136626734181045",
-    "rarityPermille": 12,
-    "originalRarityPermille": 20,
-    "rarity": 1.2,
-    "originalRarity": 2,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/weld-master.svg",
-      "tgs": "gifts/mythmask/assets/models/weld-master.tgs"
-    }
-  },
-  {
-    "name": "Area 51",
-    "customEmojiId": "5417943287891799402",
-    "rarityPermille": 13,
-    "originalRarityPermille": 15,
-    "rarity": 1.3,
-    "originalRarity": 1.5,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/area-51.svg",
-      "tgs": "gifts/mythmask/assets/models/area-51.tgs"
-    }
-  },
-  {
     "name": "Clockwork",
     "customEmojiId": "5418387275841058855",
     "rarityPermille": 13,
@@ -1399,18 +1435,6 @@ export const models = [
     "assets": {
       "svg": "gifts/mythmask/assets/models/clockwork.svg",
       "tgs": "gifts/mythmask/assets/models/clockwork.tgs"
-    }
-  },
-  {
-    "name": "Cuban Pete",
-    "customEmojiId": "5418208553661934373",
-    "rarityPermille": 13,
-    "originalRarityPermille": 15,
-    "rarity": 1.3,
-    "originalRarity": 1.5,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/cuban-pete.svg",
-      "tgs": "gifts/mythmask/assets/models/cuban-pete.tgs"
     }
   },
   {
@@ -1462,27 +1486,15 @@ export const models = [
     }
   },
   {
-    "name": "Sea Dragon",
-    "customEmojiId": "5418365775234772273",
+    "name": "Tribal Warrior",
+    "customEmojiId": "5418029354741441009",
     "rarityPermille": 13,
-    "originalRarityPermille": 15,
+    "originalRarityPermille": 20,
     "rarity": 1.3,
-    "originalRarity": 1.5,
+    "originalRarity": 2,
     "assets": {
-      "svg": "gifts/mythmask/assets/models/sea-dragon.svg",
-      "tgs": "gifts/mythmask/assets/models/sea-dragon.tgs"
-    }
-  },
-  {
-    "name": "Third Eye",
-    "customEmojiId": "5417985919737186649",
-    "rarityPermille": 13,
-    "originalRarityPermille": 15,
-    "rarity": 1.3,
-    "originalRarity": 1.5,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/third-eye.svg",
-      "tgs": "gifts/mythmask/assets/models/third-eye.tgs"
+      "svg": "gifts/mythmask/assets/models/tribal-warrior.svg",
+      "tgs": "gifts/mythmask/assets/models/tribal-warrior.tgs"
     }
   },
   {
@@ -1546,18 +1558,6 @@ export const models = [
     }
   },
   {
-    "name": "Tribal Warrior",
-    "customEmojiId": "5418029354741441009",
-    "rarityPermille": 14,
-    "originalRarityPermille": 20,
-    "rarity": 1.4,
-    "originalRarity": 2,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/tribal-warrior.svg",
-      "tgs": "gifts/mythmask/assets/models/tribal-warrior.tgs"
-    }
-  },
-  {
     "name": "Doomsday",
     "customEmojiId": "5418179605582359361",
     "rarityPermille": 15,
@@ -1606,6 +1606,18 @@ export const models = [
     }
   },
   {
+    "name": "Tragic Face",
+    "customEmojiId": "5418036239574018088",
+    "rarityPermille": 17,
+    "originalRarityPermille": 20,
+    "rarity": 1.7,
+    "originalRarity": 2,
+    "assets": {
+      "svg": "gifts/mythmask/assets/models/tragic-face.svg",
+      "tgs": "gifts/mythmask/assets/models/tragic-face.tgs"
+    }
+  },
+  {
     "name": "Golden Moth",
     "customEmojiId": "5417918445800957550",
     "rarityPermille": 18,
@@ -1627,18 +1639,6 @@ export const models = [
     "assets": {
       "svg": "gifts/mythmask/assets/models/red-oni.svg",
       "tgs": "gifts/mythmask/assets/models/red-oni.tgs"
-    }
-  },
-  {
-    "name": "Tragic Face",
-    "customEmojiId": "5418036239574018088",
-    "rarityPermille": 18,
-    "originalRarityPermille": 20,
-    "rarity": 1.8,
-    "originalRarity": 2,
-    "assets": {
-      "svg": "gifts/mythmask/assets/models/tragic-face.svg",
-      "tgs": "gifts/mythmask/assets/models/tragic-face.tgs"
     }
   },
   {
@@ -5072,29 +5072,6 @@ export const backdrops = [
     }
   },
   {
-    "name": "Midnight Blue",
-    "backdropId": 48,
-    "customEmojiId": "5375050733701852215",
-    "centerColor": 6056325,
-    "edgeColor": 3489879,
-    "patternColor": 199192,
-    "textColor": 12569824,
-    "hex": {
-      "centerColor": "#5c6985",
-      "edgeColor": "#354057",
-      "patternColor": "#030a18",
-      "textColor": "#bfcce0"
-    },
-    "rarityPermille": 11,
-    "originalRarityPermille": 10,
-    "rarity": 1.1,
-    "originalRarity": 1,
-    "assets": {
-      "circleSvg": "assets/backdrops/5c6985-354057-circle.svg",
-      "squareSvg": "assets/backdrops/5c6985-354057-square.svg"
-    }
-  },
-  {
     "name": "Pacific Green",
     "backdropId": 12,
     "customEmojiId": "5375523141449707206",
@@ -5509,6 +5486,29 @@ export const backdrops = [
     }
   },
   {
+    "name": "Midnight Blue",
+    "backdropId": 48,
+    "customEmojiId": "5375050733701852215",
+    "centerColor": 6056325,
+    "edgeColor": 3489879,
+    "patternColor": 199192,
+    "textColor": 12569824,
+    "hex": {
+      "centerColor": "#5c6985",
+      "edgeColor": "#354057",
+      "patternColor": "#030a18",
+      "textColor": "#bfcce0"
+    },
+    "rarityPermille": 12,
+    "originalRarityPermille": 10,
+    "rarity": 1.2,
+    "originalRarity": 1,
+    "assets": {
+      "circleSvg": "assets/backdrops/5c6985-354057-circle.svg",
+      "squareSvg": "assets/backdrops/5c6985-354057-square.svg"
+    }
+  },
+  {
     "name": "Moonstone",
     "backdropId": 33,
     "customEmojiId": "5375335404134231481",
@@ -5670,29 +5670,6 @@ export const backdrops = [
     }
   },
   {
-    "name": "Ivory White",
-    "backdropId": 41,
-    "customEmojiId": "5375500438252580046",
-    "centerColor": 12236465,
-    "edgeColor": 10591639,
-    "patternColor": 6709074,
-    "textColor": 16119026,
-    "hex": {
-      "centerColor": "#bab6b1",
-      "edgeColor": "#a19d97",
-      "patternColor": "#665f52",
-      "textColor": "#f5f4f2"
-    },
-    "rarityPermille": 13,
-    "originalRarityPermille": 12,
-    "rarity": 1.3,
-    "originalRarity": 1.2,
-    "assets": {
-      "circleSvg": "assets/backdrops/bab6b1-a19d97-circle.svg",
-      "squareSvg": "assets/backdrops/bab6b1-a19d97-square.svg"
-    }
-  },
-  {
     "name": "Mint Green",
     "backdropId": 14,
     "customEmojiId": "5375453017518666054",
@@ -5716,26 +5693,26 @@ export const backdrops = [
     }
   },
   {
-    "name": "Roman Silver",
-    "backdropId": 43,
-    "customEmojiId": "5375482502469152633",
-    "centerColor": 10725557,
-    "edgeColor": 8159370,
-    "patternColor": 4146512,
-    "textColor": 14344162,
+    "name": "Pistachio",
+    "backdropId": 36,
+    "customEmojiId": "5375280450027679837",
+    "centerColor": 9941116,
+    "edgeColor": 6062412,
+    "patternColor": 2639643,
+    "textColor": 14283465,
     "hex": {
-      "centerColor": "#a3a8b5",
-      "edgeColor": "#7c808a",
-      "patternColor": "#3f4550",
-      "textColor": "#dadfe2"
+      "centerColor": "#97b07c",
+      "edgeColor": "#5c814c",
+      "patternColor": "#28471b",
+      "textColor": "#d9f2c9"
     },
     "rarityPermille": 13,
-    "originalRarityPermille": 12,
+    "originalRarityPermille": 15,
     "rarity": 1.3,
-    "originalRarity": 1.2,
+    "originalRarity": 1.5,
     "assets": {
-      "circleSvg": "assets/backdrops/a3a8b5-7c808a-circle.svg",
-      "squareSvg": "assets/backdrops/a3a8b5-7c808a-square.svg"
+      "circleSvg": "assets/backdrops/97b07c-5c814c-circle.svg",
+      "squareSvg": "assets/backdrops/97b07c-5c814c-square.svg"
     }
   },
   {
@@ -5854,6 +5831,29 @@ export const backdrops = [
     }
   },
   {
+    "name": "Ivory White",
+    "backdropId": 41,
+    "customEmojiId": "5375500438252580046",
+    "centerColor": 12236465,
+    "edgeColor": 10591639,
+    "patternColor": 6709074,
+    "textColor": 16119026,
+    "hex": {
+      "centerColor": "#bab6b1",
+      "edgeColor": "#a19d97",
+      "patternColor": "#665f52",
+      "textColor": "#f5f4f2"
+    },
+    "rarityPermille": 14,
+    "originalRarityPermille": 12,
+    "rarity": 1.4,
+    "originalRarity": 1.2,
+    "assets": {
+      "circleSvg": "assets/backdrops/bab6b1-a19d97-circle.svg",
+      "squareSvg": "assets/backdrops/bab6b1-a19d97-square.svg"
+    }
+  },
+  {
     "name": "Lemongrass",
     "backdropId": 17,
     "customEmojiId": "5375580127075793214",
@@ -5900,26 +5900,26 @@ export const backdrops = [
     }
   },
   {
-    "name": "Pistachio",
-    "backdropId": 36,
-    "customEmojiId": "5375280450027679837",
-    "centerColor": 9941116,
-    "edgeColor": 6062412,
-    "patternColor": 2639643,
-    "textColor": 14283465,
+    "name": "Roman Silver",
+    "backdropId": 43,
+    "customEmojiId": "5375482502469152633",
+    "centerColor": 10725557,
+    "edgeColor": 8159370,
+    "patternColor": 4146512,
+    "textColor": 14344162,
     "hex": {
-      "centerColor": "#97b07c",
-      "edgeColor": "#5c814c",
-      "patternColor": "#28471b",
-      "textColor": "#d9f2c9"
+      "centerColor": "#a3a8b5",
+      "edgeColor": "#7c808a",
+      "patternColor": "#3f4550",
+      "textColor": "#dadfe2"
     },
     "rarityPermille": 14,
-    "originalRarityPermille": 15,
+    "originalRarityPermille": 12,
     "rarity": 1.4,
-    "originalRarity": 1.5,
+    "originalRarity": 1.2,
     "assets": {
-      "circleSvg": "assets/backdrops/97b07c-5c814c-circle.svg",
-      "squareSvg": "assets/backdrops/97b07c-5c814c-square.svg"
+      "circleSvg": "assets/backdrops/a3a8b5-7c808a-circle.svg",
+      "squareSvg": "assets/backdrops/a3a8b5-7c808a-square.svg"
     }
   },
   {

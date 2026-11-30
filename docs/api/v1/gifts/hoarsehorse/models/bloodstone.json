@@ -1,0 +1,22 @@
+{
+  "type": "model",
+  "slug": "bloodstone",
+  "name": "Bloodstone",
+  "customEmojiId": "5208663387122217726",
+  "rarityPermille": 9,
+  "originalRarityPermille": 10,
+  "rarity": 0.9,
+  "originalRarity": 1,
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/bloodstone.svg",
+  "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/bloodstone.tgs",
+  "assets": {
+    "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/bloodstone.svg",
+    "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/bloodstone.tgs"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/models/bloodstone.json"
+}

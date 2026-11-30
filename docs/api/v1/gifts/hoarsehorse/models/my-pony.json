@@ -1,0 +1,22 @@
+{
+  "type": "model",
+  "slug": "my-pony",
+  "name": "My Pony",
+  "customEmojiId": "5211118295939328022",
+  "rarityPermille": 36,
+  "originalRarityPermille": 30,
+  "rarity": 3.6,
+  "originalRarity": 3,
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/my-pony.svg",
+  "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/my-pony.tgs",
+  "assets": {
+    "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/my-pony.svg",
+    "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/my-pony.tgs"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/models/my-pony.json"
+}

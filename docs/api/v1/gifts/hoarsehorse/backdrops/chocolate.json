@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "chocolate",
+  "name": "Chocolate",
+  "backdropId": 59,
+  "customEmojiId": "5375145089838378346",
+  "centerColor": 10776152,
+  "edgeColor": 7619643,
+  "patternColor": 4065794,
+  "textColor": 14988972,
+  "hex": {
+    "centerColor": "#a46e58",
+    "edgeColor": "#74443b",
+    "patternColor": "#3e0a02",
+    "textColor": "#e4b6ac"
+  },
+  "rarityPermille": 15,
+  "originalRarityPermille": 12,
+  "rarity": 1.5,
+  "originalRarity": 1.2,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/a46e58-74443b-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/a46e58-74443b-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/a46e58-74443b-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/chocolate.json"
+}

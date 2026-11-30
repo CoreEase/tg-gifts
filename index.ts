@@ -1883,6 +1883,7 @@ export const collections = [
   { slug: "heartlocket", name: "Heart Lockets", count: 1329, modelCount: 60, patternCount: 240, backdropCount: 80, inFragment: true, original: "gifts/heartlocket/original.svg" },
   { slug: "heroichelmet", name: "Heroic Helmets", count: 1342, modelCount: 50, patternCount: 262, backdropCount: 80, inFragment: true, original: "gifts/heroichelmet/original.svg" },
   { slug: "hexpot", name: "Hex Pots", count: 14748, modelCount: 80, patternCount: 138, backdropCount: 60, inFragment: true, original: "gifts/hexpot/original.svg" },
+  { slug: "hoarsehorse", name: "Hoarse Horse", count: null, modelCount: 117, patternCount: 200, backdropCount: 80, inFragment: false, original: "gifts/hoarsehorse/original.svg" },
   { slug: "holidaydrink", name: "Holiday Drinks", count: 6567, modelCount: 50, patternCount: 202, backdropCount: 80, inFragment: true, original: "gifts/holidaydrink/original.svg" },
   { slug: "homemadecake", name: "Homemade Cakes", count: 33534, modelCount: 100, patternCount: 256, backdropCount: 60, inFragment: true, original: "gifts/homemadecake/original.svg" },
   { slug: "hypnolollipop", name: "Hypno Lollipops", count: 9048, modelCount: 100, patternCount: 255, backdropCount: 60, inFragment: true, original: "gifts/hypnolollipop/original.svg" },

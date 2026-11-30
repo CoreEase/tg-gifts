@@ -1,0 +1,22 @@
+{
+  "type": "model",
+  "slug": "porcelain",
+  "name": "Porcelain",
+  "customEmojiId": "5211096413080956201",
+  "rarityPermille": 15,
+  "originalRarityPermille": 20,
+  "rarity": 1.5,
+  "originalRarity": 2,
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/porcelain.svg",
+  "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/porcelain.tgs",
+  "assets": {
+    "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/porcelain.svg",
+    "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/models/porcelain.tgs"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/models/porcelain.json"
+}

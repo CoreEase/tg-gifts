@@ -1,0 +1,20 @@
+{
+  "type": "pattern",
+  "slug": "pirate-hat",
+  "name": "Pirate Hat",
+  "customEmojiId": "5199666663292700153",
+  "rarityPermille": 2,
+  "originalRarityPermille": 3,
+  "rarity": 0.2,
+  "originalRarity": 0.3,
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/pirate-hat.png",
+  "assets": {
+    "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/pirate-hat.png"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/pirate-hat.json"
+}

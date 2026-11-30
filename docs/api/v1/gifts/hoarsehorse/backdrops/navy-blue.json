@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "navy-blue",
+  "name": "Navy Blue",
+  "backdropId": 6,
+  "customEmojiId": "5375095358412057425",
+  "centerColor": 7118557,
+  "edgeColor": 6057673,
+  "patternColor": 1194402,
+  "textColor": 13885951,
+  "hex": {
+    "centerColor": "#6c9edd",
+    "edgeColor": "#5c6ec9",
+    "patternColor": "#1239a2",
+    "textColor": "#d3e1ff"
+  },
+  "rarityPermille": 11,
+  "originalRarityPermille": 10,
+  "rarity": 1.1,
+  "originalRarity": 1,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6c9edd-5c6ec9-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6c9edd-5c6ec9-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6c9edd-5c6ec9-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/navy-blue.json"
+}

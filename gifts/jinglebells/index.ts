@@ -1282,18 +1282,6 @@ export const models = [
     }
   },
   {
-    "name": "Solid Gold",
-    "customEmojiId": "5247057237947476835",
-    "rarityPermille": 9,
-    "originalRarityPermille": 9,
-    "rarity": 0.9,
-    "originalRarity": 0.9,
-    "assets": {
-      "svg": "gifts/jinglebells/assets/models/solid-gold.svg",
-      "tgs": "gifts/jinglebells/assets/models/solid-gold.tgs"
-    }
-  },
-  {
     "name": "Tulip Time",
     "customEmojiId": "5249320178906326598",
     "rarityPermille": 9,
@@ -1327,6 +1315,30 @@ export const models = [
     "assets": {
       "svg": "gifts/jinglebells/assets/models/hypno-swirl.svg",
       "tgs": "gifts/jinglebells/assets/models/hypno-swirl.tgs"
+    }
+  },
+  {
+    "name": "Peppermint",
+    "customEmojiId": "5249444702893139596",
+    "rarityPermille": 10,
+    "originalRarityPermille": 12,
+    "rarity": 1,
+    "originalRarity": 1.2,
+    "assets": {
+      "svg": "gifts/jinglebells/assets/models/peppermint.svg",
+      "tgs": "gifts/jinglebells/assets/models/peppermint.tgs"
+    }
+  },
+  {
+    "name": "Solid Gold",
+    "customEmojiId": "5247057237947476835",
+    "rarityPermille": 10,
+    "originalRarityPermille": 9,
+    "rarity": 1,
+    "originalRarity": 0.9,
+    "assets": {
+      "svg": "gifts/jinglebells/assets/models/solid-gold.svg",
+      "tgs": "gifts/jinglebells/assets/models/solid-gold.tgs"
     }
   },
   {
@@ -1387,18 +1399,6 @@ export const models = [
     "assets": {
       "svg": "gifts/jinglebells/assets/models/magnet.svg",
       "tgs": "gifts/jinglebells/assets/models/magnet.tgs"
-    }
-  },
-  {
-    "name": "Peppermint",
-    "customEmojiId": "5249444702893139596",
-    "rarityPermille": 11,
-    "originalRarityPermille": 12,
-    "rarity": 1.1,
-    "originalRarity": 1.2,
-    "assets": {
-      "svg": "gifts/jinglebells/assets/models/peppermint.svg",
-      "tgs": "gifts/jinglebells/assets/models/peppermint.tgs"
     }
   },
   {
@@ -3142,17 +3142,6 @@ export const patterns = [
     }
   },
   {
-    "name": "Gingerbread",
-    "customEmojiId": "5199945376605439444",
-    "rarityPermille": 19,
-    "originalRarityPermille": 19,
-    "rarity": 1.9,
-    "originalRarity": 1.9,
-    "assets": {
-      "png": "gifts/jinglebells/assets/patterns/gingerbread.png"
-    }
-  },
-  {
     "name": "Rudolph",
     "customEmojiId": "5199540056246747378",
     "rarityPermille": 19,
@@ -3183,6 +3172,17 @@ export const patterns = [
     "originalRarity": 2,
     "assets": {
       "png": "gifts/jinglebells/assets/patterns/festive-wreath.png"
+    }
+  },
+  {
+    "name": "Gingerbread",
+    "customEmojiId": "5199945376605439444",
+    "rarityPermille": 20,
+    "originalRarityPermille": 19,
+    "rarity": 2,
+    "originalRarity": 1.9,
+    "assets": {
+      "png": "gifts/jinglebells/assets/patterns/gingerbread.png"
     }
   },
   {
@@ -3249,17 +3249,6 @@ export const patterns = [
     "originalRarity": 2.4,
     "assets": {
       "png": "gifts/jinglebells/assets/patterns/ice-pop.png"
-    }
-  },
-  {
-    "name": "Magic Wand",
-    "customEmojiId": "5199565744446145009",
-    "rarityPermille": 23,
-    "originalRarityPermille": 24,
-    "rarity": 2.3,
-    "originalRarity": 2.4,
-    "assets": {
-      "png": "gifts/jinglebells/assets/patterns/magic-wand.png"
     }
   },
   {
@@ -3381,6 +3370,17 @@ export const patterns = [
     "originalRarity": 2.3,
     "assets": {
       "png": "gifts/jinglebells/assets/patterns/jingle-bell.png"
+    }
+  },
+  {
+    "name": "Magic Wand",
+    "customEmojiId": "5199565744446145009",
+    "rarityPermille": 24,
+    "originalRarityPermille": 24,
+    "rarity": 2.4,
+    "originalRarity": 2.4,
+    "assets": {
+      "png": "gifts/jinglebells/assets/patterns/magic-wand.png"
     }
   },
   {

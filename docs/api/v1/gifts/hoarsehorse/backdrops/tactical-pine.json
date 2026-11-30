@@ -1,0 +1,32 @@
+{
+  "type": "backdrop",
+  "slug": "tactical-pine",
+  "name": "Tactical Pine",
+  "backdropId": 61,
+  "customEmojiId": "5375347412862793082",
+  "centerColor": 4489835,
+  "edgeColor": 3105641,
+  "patternColor": 9764,
+  "textColor": 12052179,
+  "hex": {
+    "centerColor": "#44826b",
+    "edgeColor": "#2f6369",
+    "patternColor": "#002624",
+    "textColor": "#b7e6d3"
+  },
+  "rarityPermille": 9,
+  "originalRarityPermille": 12,
+  "rarity": 0.9,
+  "originalRarity": 1.2,
+  "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/44826b-2f6369-square.svg",
+  "assets": {
+    "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/44826b-2f6369-circle.svg",
+    "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/44826b-2f6369-square.svg"
+  },
+  "gift": {
+    "slug": "hoarsehorse",
+    "name": "Hoarse Horse",
+    "id": "5956308547863052791"
+  },
+  "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/tactical-pine.json"
+}
