@@ -1078,6 +1078,18 @@ export const models = [
     }
   },
   {
+    "name": "Like Cycle",
+    "customEmojiId": "5249326299234724700",
+    "rarityPermille": 5,
+    "originalRarityPermille": 6,
+    "rarity": 0.5,
+    "originalRarity": 0.6,
+    "assets": {
+      "svg": "gifts/deskcalendar/assets/models/like-cycle.svg",
+      "tgs": "gifts/deskcalendar/assets/models/like-cycle.tgs"
+    }
+  },
+  {
     "name": "March",
     "customEmojiId": "5246823681920887827",
     "rarityPermille": 5,
@@ -1255,18 +1267,6 @@ export const models = [
     "assets": {
       "svg": "gifts/deskcalendar/assets/models/january.svg",
       "tgs": "gifts/deskcalendar/assets/models/january.tgs"
-    }
-  },
-  {
-    "name": "Like Cycle",
-    "customEmojiId": "5249326299234724700",
-    "rarityPermille": 6,
-    "originalRarityPermille": 6,
-    "rarity": 0.6,
-    "originalRarity": 0.6,
-    "assets": {
-      "svg": "gifts/deskcalendar/assets/models/like-cycle.svg",
-      "tgs": "gifts/deskcalendar/assets/models/like-cycle.tgs"
     }
   },
   {
