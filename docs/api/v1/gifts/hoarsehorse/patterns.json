@@ -40,23 +40,23 @@
     },
     {
       "type": "pattern",
-      "slug": "bull-of-heaven",
-      "name": "Bull of Heaven",
-      "customEmojiId": "5199518259287723654",
+      "slug": "cat-mask",
+      "name": "Cat Mask",
+      "customEmojiId": "5199751016450395261",
       "rarityPermille": 2,
-      "originalRarityPermille": 2,
+      "originalRarityPermille": 3,
       "rarity": 0.2,
-      "originalRarity": 0.2,
+      "originalRarity": 0.3,
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bull-of-heaven.png",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cat-mask.png",
       "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bull-of-heaven.png"
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cat-mask.png"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/bull-of-heaven.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/cat-mask.json"
     },
     {
       "type": "pattern",
@@ -100,46 +100,6 @@
     },
     {
       "type": "pattern",
-      "slug": "griffon",
-      "name": "Griffon",
-      "customEmojiId": "5199733754976831104",
-      "rarityPermille": 2,
-      "originalRarityPermille": 3,
-      "rarity": 0.2,
-      "originalRarity": 0.3,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/griffon.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/griffon.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/griffon.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "leaf",
-      "name": "Leaf",
-      "customEmojiId": "5199589658824052117",
-      "rarityPermille": 2,
-      "originalRarityPermille": 3,
-      "rarity": 0.2,
-      "originalRarity": 0.3,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/leaf.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/leaf.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/leaf.json"
-    },
-    {
-      "type": "pattern",
       "slug": "lion-of-babylon",
       "name": "Lion of Babylon",
       "customEmojiId": "5199765593569398366",
@@ -157,26 +117,6 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/lion-of-babylon.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/lion-of-babylon.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "manta-ray",
-      "name": "Manta Ray",
-      "customEmojiId": "5199852231649690419",
-      "rarityPermille": 2,
-      "originalRarityPermille": 4,
-      "rarity": 0.2,
-      "originalRarity": 0.4,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/manta-ray.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/manta-ray.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/manta-ray.json"
     },
     {
       "type": "pattern",
@@ -200,26 +140,6 @@
     },
     {
       "type": "pattern",
-      "slug": "owl",
-      "name": "Owl",
-      "customEmojiId": "5199736804403612865",
-      "rarityPermille": 2,
-      "originalRarityPermille": 4,
-      "rarity": 0.2,
-      "originalRarity": 0.4,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/owl.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/owl.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/owl.json"
-    },
-    {
-      "type": "pattern",
       "slug": "pirate-hat",
       "name": "Pirate Hat",
       "customEmojiId": "5199666663292700153",
@@ -240,9 +160,9 @@
     },
     {
       "type": "pattern",
-      "slug": "shinto-shrine",
-      "name": "Shinto Shrine",
-      "customEmojiId": "5199478432055988373",
+      "slug": "shako",
+      "name": "Shako",
+      "customEmojiId": "5199855955386337078",
       "rarityPermille": 2,
       "originalRarityPermille": 3,
       "rarity": 0.2,
@@ -252,31 +172,11 @@
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shinto-shrine.png",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shako.png",
       "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shinto-shrine.png"
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shako.png"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/shinto-shrine.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "trickster-fox",
-      "name": "Trickster Fox",
-      "customEmojiId": "5199707800489464034",
-      "rarityPermille": 2,
-      "originalRarityPermille": 3,
-      "rarity": 0.2,
-      "originalRarity": 0.3,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/trickster-fox.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/trickster-fox.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/trickster-fox.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/shako.json"
     },
     {
       "type": "pattern",
@@ -380,23 +280,23 @@
     },
     {
       "type": "pattern",
-      "slug": "calm-wolf",
-      "name": "Calm Wolf",
-      "customEmojiId": "5199642521281532199",
+      "slug": "bull-of-heaven",
+      "name": "Bull of Heaven",
+      "customEmojiId": "5199518259287723654",
       "rarityPermille": 3,
-      "originalRarityPermille": 4,
+      "originalRarityPermille": 2,
       "rarity": 0.3,
-      "originalRarity": 0.4,
+      "originalRarity": 0.2,
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/calm-wolf.png",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bull-of-heaven.png",
       "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/calm-wolf.png"
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bull-of-heaven.png"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/calm-wolf.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/bull-of-heaven.json"
     },
     {
       "type": "pattern",
@@ -417,26 +317,6 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/candle.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/candle.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "cat-mask",
-      "name": "Cat Mask",
-      "customEmojiId": "5199751016450395261",
-      "rarityPermille": 3,
-      "originalRarityPermille": 3,
-      "rarity": 0.3,
-      "originalRarity": 0.3,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cat-mask.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cat-mask.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/cat-mask.json"
     },
     {
       "type": "pattern",
@@ -477,26 +357,6 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/coin-purse.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/coin-purse.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "dagger",
-      "name": "Dagger",
-      "customEmojiId": "5199675966191864697",
-      "rarityPermille": 3,
-      "originalRarityPermille": 4,
-      "rarity": 0.3,
-      "originalRarity": 0.4,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/dagger.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/dagger.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/dagger.json"
     },
     {
       "type": "pattern",
@@ -557,26 +417,6 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/fehu-rune.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/fehu-rune.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "fire",
-      "name": "Fire",
-      "customEmojiId": "5199557987735208484",
-      "rarityPermille": 3,
-      "originalRarityPermille": 4,
-      "rarity": 0.3,
-      "originalRarity": 0.4,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/fire.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/fire.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/fire.json"
     },
     {
       "type": "pattern",
@@ -680,6 +520,26 @@
     },
     {
       "type": "pattern",
+      "slug": "griffon",
+      "name": "Griffon",
+      "customEmojiId": "5199733754976831104",
+      "rarityPermille": 3,
+      "originalRarityPermille": 3,
+      "rarity": 0.3,
+      "originalRarity": 0.3,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/griffon.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/griffon.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/griffon.json"
+    },
+    {
+      "type": "pattern",
       "slug": "heart",
       "name": "Heart",
       "customEmojiId": "5199448474659098272",
@@ -740,9 +600,9 @@
     },
     {
       "type": "pattern",
-      "slug": "love-lock",
-      "name": "Love Lock",
-      "customEmojiId": "5199543157213139030",
+      "slug": "inguz-rune",
+      "name": "Inguz Rune",
+      "customEmojiId": "5199780557235455952",
       "rarityPermille": 3,
       "originalRarityPermille": 3,
       "rarity": 0.3,
@@ -752,11 +612,51 @@
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/love-lock.png",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/inguz-rune.png",
       "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/love-lock.png"
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/inguz-rune.png"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/love-lock.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/inguz-rune.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "leaf",
+      "name": "Leaf",
+      "customEmojiId": "5199589658824052117",
+      "rarityPermille": 3,
+      "originalRarityPermille": 3,
+      "rarity": 0.3,
+      "originalRarity": 0.3,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/leaf.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/leaf.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/leaf.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "lily",
+      "name": "Lily",
+      "customEmojiId": "5199594718295526169",
+      "rarityPermille": 3,
+      "originalRarityPermille": 4,
+      "rarity": 0.3,
+      "originalRarity": 0.4,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/lily.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/lily.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/lily.json"
     },
     {
       "type": "pattern",
@@ -777,6 +677,26 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/mannaz-rune.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/mannaz-rune.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "manta-ray",
+      "name": "Manta Ray",
+      "customEmojiId": "5199852231649690419",
+      "rarityPermille": 3,
+      "originalRarityPermille": 4,
+      "rarity": 0.3,
+      "originalRarity": 0.4,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/manta-ray.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/manta-ray.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/manta-ray.json"
     },
     {
       "type": "pattern",
@@ -857,6 +777,26 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/okami-wolf.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/okami-wolf.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "owl",
+      "name": "Owl",
+      "customEmojiId": "5199736804403612865",
+      "rarityPermille": 3,
+      "originalRarityPermille": 4,
+      "rarity": 0.3,
+      "originalRarity": 0.4,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/owl.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/owl.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/owl.json"
     },
     {
       "type": "pattern",
@@ -980,6 +920,26 @@
     },
     {
       "type": "pattern",
+      "slug": "potion",
+      "name": "Potion",
+      "customEmojiId": "5199510532641560275",
+      "rarityPermille": 3,
+      "originalRarityPermille": 3,
+      "rarity": 0.3,
+      "originalRarity": 0.3,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/potion.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/potion.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/potion.json"
+    },
+    {
+      "type": "pattern",
       "slug": "sakura",
       "name": "Sakura",
       "customEmojiId": "5199856934638878837",
@@ -1020,9 +980,9 @@
     },
     {
       "type": "pattern",
-      "slug": "shako",
-      "name": "Shako",
-      "customEmojiId": "5199855955386337078",
+      "slug": "shinto-shrine",
+      "name": "Shinto Shrine",
+      "customEmojiId": "5199478432055988373",
       "rarityPermille": 3,
       "originalRarityPermille": 3,
       "rarity": 0.3,
@@ -1032,11 +992,31 @@
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shako.png",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shinto-shrine.png",
       "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shako.png"
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shinto-shrine.png"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/shako.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/shinto-shrine.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "skull",
+      "name": "Skull",
+      "customEmojiId": "5199619431537348678",
+      "rarityPermille": 3,
+      "originalRarityPermille": 4,
+      "rarity": 0.3,
+      "originalRarity": 0.4,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/skull.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/skull.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/skull.json"
     },
     {
       "type": "pattern",
@@ -1100,6 +1080,26 @@
     },
     {
       "type": "pattern",
+      "slug": "trickster-fox",
+      "name": "Trickster Fox",
+      "customEmojiId": "5199707800489464034",
+      "rarityPermille": 3,
+      "originalRarityPermille": 3,
+      "rarity": 0.3,
+      "originalRarity": 0.3,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/trickster-fox.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/trickster-fox.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/trickster-fox.json"
+    },
+    {
+      "type": "pattern",
       "slug": "tulip",
       "name": "Tulip",
       "customEmojiId": "5199743169545146465",
@@ -1117,6 +1117,26 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/tulip.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/tulip.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "two-katanas",
+      "name": "Two Katanas",
+      "customEmojiId": "5199814255548864362",
+      "rarityPermille": 3,
+      "originalRarityPermille": 3,
+      "rarity": 0.3,
+      "originalRarity": 0.3,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/two-katanas.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/two-katanas.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/two-katanas.json"
     },
     {
       "type": "pattern",
@@ -1240,6 +1260,26 @@
     },
     {
       "type": "pattern",
+      "slug": "calm-wolf",
+      "name": "Calm Wolf",
+      "customEmojiId": "5199642521281532199",
+      "rarityPermille": 4,
+      "originalRarityPermille": 4,
+      "rarity": 0.4,
+      "originalRarity": 0.4,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/calm-wolf.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/calm-wolf.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/calm-wolf.json"
+    },
+    {
+      "type": "pattern",
       "slug": "chest",
       "name": "Chest",
       "customEmojiId": "5199799017004894591",
@@ -1297,6 +1337,26 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/crystal-ball.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/crystal-ball.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "dagger",
+      "name": "Dagger",
+      "customEmojiId": "5199675966191864697",
+      "rarityPermille": 4,
+      "originalRarityPermille": 4,
+      "rarity": 0.4,
+      "originalRarity": 0.4,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/dagger.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/dagger.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/dagger.json"
     },
     {
       "type": "pattern",
@@ -1360,46 +1420,6 @@
     },
     {
       "type": "pattern",
-      "slug": "double-axe",
-      "name": "Double Axe",
-      "customEmojiId": "5199414905194712818",
-      "rarityPermille": 4,
-      "originalRarityPermille": 4,
-      "rarity": 0.4,
-      "originalRarity": 0.4,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/double-axe.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/double-axe.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/double-axe.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "earth",
-      "name": "Earth",
-      "customEmojiId": "5199963814900042040",
-      "rarityPermille": 4,
-      "originalRarityPermille": 4,
-      "rarity": 0.4,
-      "originalRarity": 0.4,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/earth.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/earth.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/earth.json"
-    },
-    {
-      "type": "pattern",
       "slug": "elephant",
       "name": "Elephant",
       "customEmojiId": "5199694971422146836",
@@ -1417,26 +1437,6 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/elephant.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/elephant.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "evil-dragon",
-      "name": "Evil Dragon",
-      "customEmojiId": "5199535271653181454",
-      "rarityPermille": 4,
-      "originalRarityPermille": 5,
-      "rarity": 0.4,
-      "originalRarity": 0.5,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/evil-dragon.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/evil-dragon.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/evil-dragon.json"
     },
     {
       "type": "pattern",
@@ -1460,6 +1460,26 @@
     },
     {
       "type": "pattern",
+      "slug": "fire",
+      "name": "Fire",
+      "customEmojiId": "5199557987735208484",
+      "rarityPermille": 4,
+      "originalRarityPermille": 4,
+      "rarity": 0.4,
+      "originalRarity": 0.4,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/fire.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/fire.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/fire.json"
+    },
+    {
+      "type": "pattern",
       "slug": "galaxy",
       "name": "Galaxy",
       "customEmojiId": "5199493898233219049",
@@ -1477,26 +1497,6 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/galaxy.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/galaxy.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "gear",
-      "name": "Gear",
-      "customEmojiId": "5199963565791939900",
-      "rarityPermille": 4,
-      "originalRarityPermille": 4,
-      "rarity": 0.4,
-      "originalRarity": 0.4,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/gear.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/gear.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/gear.json"
     },
     {
       "type": "pattern",
@@ -1580,26 +1580,6 @@
     },
     {
       "type": "pattern",
-      "slug": "inguz-rune",
-      "name": "Inguz Rune",
-      "customEmojiId": "5199780557235455952",
-      "rarityPermille": 4,
-      "originalRarityPermille": 3,
-      "rarity": 0.4,
-      "originalRarity": 0.3,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/inguz-rune.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/inguz-rune.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/inguz-rune.json"
-    },
-    {
-      "type": "pattern",
       "slug": "jolly-roger",
       "name": "Jolly Roger",
       "customEmojiId": "5199466333133113018",
@@ -1660,26 +1640,6 @@
     },
     {
       "type": "pattern",
-      "slug": "lily",
-      "name": "Lily",
-      "customEmojiId": "5199594718295526169",
-      "rarityPermille": 4,
-      "originalRarityPermille": 4,
-      "rarity": 0.4,
-      "originalRarity": 0.4,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/lily.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/lily.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/lily.json"
-    },
-    {
-      "type": "pattern",
       "slug": "lotus-flower",
       "name": "Lotus Flower",
       "customEmojiId": "5199764283604373260",
@@ -1697,6 +1657,26 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/lotus-flower.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/lotus-flower.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "love-lock",
+      "name": "Love Lock",
+      "customEmojiId": "5199543157213139030",
+      "rarityPermille": 4,
+      "originalRarityPermille": 3,
+      "rarity": 0.4,
+      "originalRarity": 0.3,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/love-lock.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/love-lock.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/love-lock.json"
     },
     {
       "type": "pattern",
@@ -1900,26 +1880,6 @@
     },
     {
       "type": "pattern",
-      "slug": "potion",
-      "name": "Potion",
-      "customEmojiId": "5199510532641560275",
-      "rarityPermille": 4,
-      "originalRarityPermille": 3,
-      "rarity": 0.4,
-      "originalRarity": 0.3,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/potion.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/potion.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/potion.json"
-    },
-    {
-      "type": "pattern",
       "slug": "rhino-warrior",
       "name": "Rhino Warrior",
       "customEmojiId": "5199722768450487484",
@@ -1957,6 +1917,26 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/rook.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/rook.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "rose",
+      "name": "Rose",
+      "customEmojiId": "5199847348271877856",
+      "rarityPermille": 4,
+      "originalRarityPermille": 4,
+      "rarity": 0.4,
+      "originalRarity": 0.4,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/rose.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/rose.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/rose.json"
     },
     {
       "type": "pattern",
@@ -2040,26 +2020,6 @@
     },
     {
       "type": "pattern",
-      "slug": "shield",
-      "name": "Shield",
-      "customEmojiId": "5199474497865945550",
-      "rarityPermille": 4,
-      "originalRarityPermille": 6,
-      "rarity": 0.4,
-      "originalRarity": 0.6,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shield.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shield.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/shield.json"
-    },
-    {
-      "type": "pattern",
       "slug": "shuriken",
       "name": "Shuriken",
       "customEmojiId": "5199657373278441561",
@@ -2077,26 +2037,6 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shuriken.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/shuriken.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "skull",
-      "name": "Skull",
-      "customEmojiId": "5199619431537348678",
-      "rarityPermille": 4,
-      "originalRarityPermille": 4,
-      "rarity": 0.4,
-      "originalRarity": 0.4,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/skull.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/skull.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/skull.json"
     },
     {
       "type": "pattern",
@@ -2280,26 +2220,6 @@
     },
     {
       "type": "pattern",
-      "slug": "two-katanas",
-      "name": "Two Katanas",
-      "customEmojiId": "5199814255548864362",
-      "rarityPermille": 4,
-      "originalRarityPermille": 3,
-      "rarity": 0.4,
-      "originalRarity": 0.3,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/two-katanas.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/two-katanas.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/two-katanas.json"
-    },
-    {
-      "type": "pattern",
       "slug": "viking",
       "name": "Viking",
       "customEmojiId": "5199809080113267301",
@@ -2400,26 +2320,6 @@
     },
     {
       "type": "pattern",
-      "slug": "bicorne",
-      "name": "Bicorne",
-      "customEmojiId": "5199462042460782106",
-      "rarityPermille": 5,
-      "originalRarityPermille": 5,
-      "rarity": 0.5,
-      "originalRarity": 0.5,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bicorne.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bicorne.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/bicorne.json"
-    },
-    {
-      "type": "pattern",
       "slug": "cavalier-hat",
       "name": "Cavalier Hat",
       "customEmojiId": "5199484170132292855",
@@ -2437,26 +2337,6 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cavalier-hat.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/cavalier-hat.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "cow-skull",
-      "name": "Cow Skull",
-      "customEmojiId": "5199674639046968689",
-      "rarityPermille": 5,
-      "originalRarityPermille": 5,
-      "rarity": 0.5,
-      "originalRarity": 0.5,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cow-skull.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cow-skull.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/cow-skull.json"
     },
     {
       "type": "pattern",
@@ -2480,6 +2360,66 @@
     },
     {
       "type": "pattern",
+      "slug": "double-axe",
+      "name": "Double Axe",
+      "customEmojiId": "5199414905194712818",
+      "rarityPermille": 5,
+      "originalRarityPermille": 4,
+      "rarity": 0.5,
+      "originalRarity": 0.4,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/double-axe.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/double-axe.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/double-axe.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "earth",
+      "name": "Earth",
+      "customEmojiId": "5199963814900042040",
+      "rarityPermille": 5,
+      "originalRarityPermille": 4,
+      "rarity": 0.5,
+      "originalRarity": 0.4,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/earth.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/earth.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/earth.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "evil-dragon",
+      "name": "Evil Dragon",
+      "customEmojiId": "5199535271653181454",
+      "rarityPermille": 5,
+      "originalRarityPermille": 5,
+      "rarity": 0.5,
+      "originalRarity": 0.5,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/evil-dragon.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/evil-dragon.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/evil-dragon.json"
+    },
+    {
+      "type": "pattern",
       "slug": "fenrir",
       "name": "Fenrir",
       "customEmojiId": "5199525530667354783",
@@ -2500,23 +2440,23 @@
     },
     {
       "type": "pattern",
-      "slug": "jewel",
-      "name": "Jewel",
-      "customEmojiId": "5199798166601371927",
+      "slug": "gear",
+      "name": "Gear",
+      "customEmojiId": "5199963565791939900",
       "rarityPermille": 5,
-      "originalRarityPermille": 7,
+      "originalRarityPermille": 4,
       "rarity": 0.5,
-      "originalRarity": 0.7,
+      "originalRarity": 0.4,
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/jewel.png",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/gear.png",
       "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/jewel.png"
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/gear.png"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/jewel.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/gear.json"
     },
     {
       "type": "pattern",
@@ -2620,46 +2560,6 @@
     },
     {
       "type": "pattern",
-      "slug": "plume-shako",
-      "name": "Plume Shako",
-      "customEmojiId": "5199423851611589961",
-      "rarityPermille": 5,
-      "originalRarityPermille": 5,
-      "rarity": 0.5,
-      "originalRarity": 0.5,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/plume-shako.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/plume-shako.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/plume-shako.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "rose",
-      "name": "Rose",
-      "customEmojiId": "5199847348271877856",
-      "rarityPermille": 5,
-      "originalRarityPermille": 4,
-      "rarity": 0.5,
-      "originalRarity": 0.4,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/rose.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/rose.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/rose.json"
-    },
-    {
-      "type": "pattern",
       "slug": "sea-dragon",
       "name": "Sea Dragon",
       "customEmojiId": "5201953540104291279",
@@ -2677,6 +2577,26 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/sea-dragon.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/sea-dragon.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "shield",
+      "name": "Shield",
+      "customEmojiId": "5199474497865945550",
+      "rarityPermille": 5,
+      "originalRarityPermille": 6,
+      "rarity": 0.5,
+      "originalRarity": 0.6,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shield.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/shield.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/shield.json"
     },
     {
       "type": "pattern",
@@ -2780,6 +2700,26 @@
     },
     {
       "type": "pattern",
+      "slug": "bicorne",
+      "name": "Bicorne",
+      "customEmojiId": "5199462042460782106",
+      "rarityPermille": 6,
+      "originalRarityPermille": 5,
+      "rarity": 0.6,
+      "originalRarity": 0.5,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bicorne.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bicorne.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/bicorne.json"
+    },
+    {
+      "type": "pattern",
       "slug": "bishop",
       "name": "Bishop",
       "customEmojiId": "5199551953306157566",
@@ -2840,23 +2780,43 @@
     },
     {
       "type": "pattern",
-      "slug": "crusader",
-      "name": "Crusader",
-      "customEmojiId": "5199701096045512582",
+      "slug": "cow-skull",
+      "name": "Cow Skull",
+      "customEmojiId": "5199674639046968689",
       "rarityPermille": 6,
-      "originalRarityPermille": 7,
+      "originalRarityPermille": 5,
       "rarity": 0.6,
-      "originalRarity": 0.7,
+      "originalRarity": 0.5,
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/crusader.png",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cow-skull.png",
       "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/crusader.png"
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cow-skull.png"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/crusader.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/cow-skull.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "cowboy-hat",
+      "name": "Cowboy Hat",
+      "customEmojiId": "5199727909526343129",
+      "rarityPermille": 6,
+      "originalRarityPermille": 6,
+      "rarity": 0.6,
+      "originalRarity": 0.6,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cowboy-hat.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cowboy-hat.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/cowboy-hat.json"
     },
     {
       "type": "pattern",
@@ -2900,6 +2860,26 @@
     },
     {
       "type": "pattern",
+      "slug": "eikthyrnir",
+      "name": "Eikthyrnir",
+      "customEmojiId": "5199875514667404240",
+      "rarityPermille": 6,
+      "originalRarityPermille": 6,
+      "rarity": 0.6,
+      "originalRarity": 0.6,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/eikthyrnir.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/eikthyrnir.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/eikthyrnir.json"
+    },
+    {
+      "type": "pattern",
       "slug": "fedora",
       "name": "Fedora",
       "customEmojiId": "5199413530805178187",
@@ -2940,6 +2920,46 @@
     },
     {
       "type": "pattern",
+      "slug": "gold",
+      "name": "Gold",
+      "customEmojiId": "5199529048245569871",
+      "rarityPermille": 6,
+      "originalRarityPermille": 6,
+      "rarity": 0.6,
+      "originalRarity": 0.6,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/gold.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/gold.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/gold.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "greek-helmet",
+      "name": "Greek Helmet",
+      "customEmojiId": "5199497274077514887",
+      "rarityPermille": 6,
+      "originalRarityPermille": 6,
+      "rarity": 0.6,
+      "originalRarity": 0.6,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/greek-helmet.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/greek-helmet.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/greek-helmet.json"
+    },
+    {
+      "type": "pattern",
       "slug": "heater-shield",
       "name": "Heater Shield",
       "customEmojiId": "5199906721899780489",
@@ -2957,6 +2977,26 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/heater-shield.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/heater-shield.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "jewel",
+      "name": "Jewel",
+      "customEmojiId": "5199798166601371927",
+      "rarityPermille": 6,
+      "originalRarityPermille": 7,
+      "rarity": 0.6,
+      "originalRarity": 0.7,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/jewel.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/jewel.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/jewel.json"
     },
     {
       "type": "pattern",
@@ -3100,43 +3140,23 @@
     },
     {
       "type": "pattern",
-      "slug": "royal-crown",
-      "name": "Royal Crown",
-      "customEmojiId": "5199769278651342343",
+      "slug": "plume-shako",
+      "name": "Plume Shako",
+      "customEmojiId": "5199423851611589961",
       "rarityPermille": 6,
-      "originalRarityPermille": 8,
+      "originalRarityPermille": 5,
       "rarity": 0.6,
-      "originalRarity": 0.8,
+      "originalRarity": 0.5,
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/royal-crown.png",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/plume-shako.png",
       "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/royal-crown.png"
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/plume-shako.png"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/royal-crown.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "royal-turban",
-      "name": "Royal Turban",
-      "customEmojiId": "5199593258006647336",
-      "rarityPermille": 6,
-      "originalRarityPermille": 6,
-      "rarity": 0.6,
-      "originalRarity": 0.6,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/royal-turban.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/royal-turban.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/royal-turban.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/plume-shako.json"
     },
     {
       "type": "pattern",
@@ -3240,26 +3260,6 @@
     },
     {
       "type": "pattern",
-      "slug": "bascinet",
-      "name": "Bascinet",
-      "customEmojiId": "5199688421597022189",
-      "rarityPermille": 7,
-      "originalRarityPermille": 8,
-      "rarity": 0.7,
-      "originalRarity": 0.8,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bascinet.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bascinet.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/bascinet.json"
-    },
-    {
-      "type": "pattern",
       "slug": "battle-axe",
       "name": "Battle Axe",
       "customEmojiId": "5199628420903899369",
@@ -3300,26 +3300,6 @@
     },
     {
       "type": "pattern",
-      "slug": "cowboy-hat",
-      "name": "Cowboy Hat",
-      "customEmojiId": "5199727909526343129",
-      "rarityPermille": 7,
-      "originalRarityPermille": 6,
-      "rarity": 0.7,
-      "originalRarity": 0.6,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cowboy-hat.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/cowboy-hat.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/cowboy-hat.json"
-    },
-    {
-      "type": "pattern",
       "slug": "crown",
       "name": "Crown",
       "customEmojiId": "5199763085308495651",
@@ -3340,63 +3320,23 @@
     },
     {
       "type": "pattern",
-      "slug": "eikthyrnir",
-      "name": "Eikthyrnir",
-      "customEmojiId": "5199875514667404240",
+      "slug": "crusader",
+      "name": "Crusader",
+      "customEmojiId": "5199701096045512582",
       "rarityPermille": 7,
-      "originalRarityPermille": 6,
+      "originalRarityPermille": 7,
       "rarity": 0.7,
-      "originalRarity": 0.6,
+      "originalRarity": 0.7,
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/eikthyrnir.png",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/crusader.png",
       "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/eikthyrnir.png"
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/crusader.png"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/eikthyrnir.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "gold",
-      "name": "Gold",
-      "customEmojiId": "5199529048245569871",
-      "rarityPermille": 7,
-      "originalRarityPermille": 6,
-      "rarity": 0.7,
-      "originalRarity": 0.6,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/gold.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/gold.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/gold.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "greek-helmet",
-      "name": "Greek Helmet",
-      "customEmojiId": "5199497274077514887",
-      "rarityPermille": 7,
-      "originalRarityPermille": 6,
-      "rarity": 0.7,
-      "originalRarity": 0.6,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/greek-helmet.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/greek-helmet.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/greek-helmet.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/crusader.json"
     },
     {
       "type": "pattern",
@@ -3540,6 +3480,46 @@
     },
     {
       "type": "pattern",
+      "slug": "royal-crown",
+      "name": "Royal Crown",
+      "customEmojiId": "5199769278651342343",
+      "rarityPermille": 7,
+      "originalRarityPermille": 8,
+      "rarity": 0.7,
+      "originalRarity": 0.8,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/royal-crown.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/royal-crown.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/royal-crown.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "royal-turban",
+      "name": "Royal Turban",
+      "customEmojiId": "5199593258006647336",
+      "rarityPermille": 7,
+      "originalRarityPermille": 6,
+      "rarity": 0.7,
+      "originalRarity": 0.6,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/royal-turban.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/royal-turban.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/royal-turban.json"
+    },
+    {
+      "type": "pattern",
       "slug": "shortsword",
       "name": "Shortsword",
       "customEmojiId": "5199699219144807756",
@@ -3597,6 +3577,26 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/yin-yang.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/yin-yang.json"
+    },
+    {
+      "type": "pattern",
+      "slug": "bascinet",
+      "name": "Bascinet",
+      "customEmojiId": "5199688421597022189",
+      "rarityPermille": 8,
+      "originalRarityPermille": 8,
+      "rarity": 0.8,
+      "originalRarity": 0.8,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bascinet.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/bascinet.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/bascinet.json"
     },
     {
       "type": "pattern",
@@ -3760,6 +3760,26 @@
     },
     {
       "type": "pattern",
+      "slug": "sun-lion",
+      "name": "Sun Lion",
+      "customEmojiId": "5199909337534861617",
+      "rarityPermille": 8,
+      "originalRarityPermille": 8,
+      "rarity": 0.8,
+      "originalRarity": 0.8,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/sun-lion.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/sun-lion.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/sun-lion.json"
+    },
+    {
+      "type": "pattern",
       "slug": "trophy",
       "name": "Trophy",
       "customEmojiId": "5199543874472675475",
@@ -3780,32 +3800,12 @@
     },
     {
       "type": "pattern",
-      "slug": "sun-lion",
-      "name": "Sun Lion",
-      "customEmojiId": "5199909337534861617",
-      "rarityPermille": 9,
-      "originalRarityPermille": 8,
-      "rarity": 0.9,
-      "originalRarity": 0.8,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/sun-lion.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/sun-lion.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/sun-lion.json"
-    },
-    {
-      "type": "pattern",
       "slug": "winged-helm",
       "name": "Winged Helm",
       "customEmojiId": "5202028006247268831",
-      "rarityPermille": 9,
+      "rarityPermille": 8,
       "originalRarityPermille": 7,
-      "rarity": 0.9,
+      "rarity": 0.8,
       "originalRarity": 0.7,
       "gift": {
         "slug": "hoarsehorse",
@@ -3823,9 +3823,9 @@
       "slug": "sleepy-unicorn",
       "name": "Sleepy Unicorn",
       "customEmojiId": "5199466646665722804",
-      "rarityPermille": 10,
+      "rarityPermille": 9,
       "originalRarityPermille": 8,
-      "rarity": 1,
+      "rarity": 0.9,
       "originalRarity": 0.8,
       "gift": {
         "slug": "hoarsehorse",
@@ -3843,9 +3843,9 @@
       "slug": "holy-grail",
       "name": "Holy Grail",
       "customEmojiId": "5199865060717016269",
-      "rarityPermille": 11,
+      "rarityPermille": 10,
       "originalRarityPermille": 8,
-      "rarity": 1.1,
+      "rarity": 1,
       "originalRarity": 0.8,
       "gift": {
         "slug": "hoarsehorse",
@@ -3863,9 +3863,9 @@
       "slug": "pegasus",
       "name": "Pegasus",
       "customEmojiId": "5199615102210311126",
-      "rarityPermille": 12,
+      "rarityPermille": 13,
       "originalRarityPermille": 15,
-      "rarity": 1.2,
+      "rarity": 1.3,
       "originalRarity": 1.5,
       "gift": {
         "slug": "hoarsehorse",
@@ -3883,9 +3883,9 @@
       "slug": "unicorn",
       "name": "Unicorn",
       "customEmojiId": "5199548367008467469",
-      "rarityPermille": 12,
+      "rarityPermille": 13,
       "originalRarityPermille": 12,
-      "rarity": 1.2,
+      "rarity": 1.3,
       "originalRarity": 1.2,
       "gift": {
         "slug": "hoarsehorse",
@@ -3920,6 +3920,26 @@
     },
     {
       "type": "pattern",
+      "slug": "arabian-horse",
+      "name": "Arabian Horse",
+      "customEmojiId": "5199442384395467198",
+      "rarityPermille": 15,
+      "originalRarityPermille": 15,
+      "rarity": 1.5,
+      "originalRarity": 1.5,
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/arabian-horse.png",
+      "assets": {
+        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/arabian-horse.png"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/arabian-horse.json"
+    },
+    {
+      "type": "pattern",
       "slug": "horseshoe",
       "name": "Horseshoe",
       "customEmojiId": "5199843530045950060",
@@ -3937,26 +3957,6 @@
         "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/horseshoe.png"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/horseshoe.json"
-    },
-    {
-      "type": "pattern",
-      "slug": "arabian-horse",
-      "name": "Arabian Horse",
-      "customEmojiId": "5199442384395467198",
-      "rarityPermille": 16,
-      "originalRarityPermille": 15,
-      "rarity": 1.6,
-      "originalRarity": 1.5,
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/arabian-horse.png",
-      "assets": {
-        "png": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/hoarsehorse/assets/patterns/arabian-horse.png"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/patterns/arabian-horse.json"
     },
     {
       "type": "pattern",
@@ -4003,9 +4003,9 @@
       "slug": "warhorse",
       "name": "Warhorse",
       "customEmojiId": "5199428060679541926",
-      "rarityPermille": 16,
+      "rarityPermille": 17,
       "originalRarityPermille": 15,
-      "rarity": 1.6,
+      "rarity": 1.7,
       "originalRarity": 1.5,
       "gift": {
         "slug": "hoarsehorse",

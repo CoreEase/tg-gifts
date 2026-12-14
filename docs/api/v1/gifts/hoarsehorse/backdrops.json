@@ -52,35 +52,67 @@
     },
     {
       "type": "backdrop",
-      "slug": "fire-engine",
-      "name": "Fire Engine",
-      "backdropId": 73,
-      "customEmojiId": "5375497006573710335",
-      "centerColor": 15753039,
-      "edgeColor": 12859721,
-      "patternColor": 6881289,
-      "textColor": 16758694,
+      "slug": "pine-green",
+      "name": "Pine Green",
+      "backdropId": 34,
+      "customEmojiId": "5375456049765578111",
+      "centerColor": 7055740,
+      "edgeColor": 4094320,
+      "patternColor": 739379,
+      "textColor": 14218725,
       "hex": {
-        "centerColor": "#f05f4f",
-        "edgeColor": "#c43949",
-        "patternColor": "#690009",
-        "textColor": "#ffb7a6"
+        "centerColor": "#6ba97c",
+        "edgeColor": "#3e7970",
+        "patternColor": "#0b4833",
+        "textColor": "#d8f5e5"
       },
-      "rarityPermille": 9,
+      "rarityPermille": 8,
       "originalRarityPermille": 10,
-      "rarity": 0.9,
+      "rarity": 0.8,
       "originalRarity": 1,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/f05f4f-c43949-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6ba97c-3e7970-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/f05f4f-c43949-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/f05f4f-c43949-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6ba97c-3e7970-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6ba97c-3e7970-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/fire-engine.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/pine-green.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "desert-sand",
+      "name": "Desert Sand",
+      "backdropId": 38,
+      "customEmojiId": "5375295684276677732",
+      "centerColor": 11771778,
+      "edgeColor": 8287067,
+      "patternColor": 5260329,
+      "textColor": 15918541,
+      "hex": {
+        "centerColor": "#b39f82",
+        "edgeColor": "#7e735b",
+        "patternColor": "#504429",
+        "textColor": "#f2e5cd"
+      },
+      "rarityPermille": 9,
+      "originalRarityPermille": 10,
+      "rarity": 0.9,
+      "originalRarity": 1,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b39f82-7e735b-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b39f82-7e735b-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b39f82-7e735b-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/desert-sand.json"
     },
     {
       "type": "backdrop",
@@ -308,38 +340,6 @@
     },
     {
       "type": "backdrop",
-      "slug": "pine-green",
-      "name": "Pine Green",
-      "backdropId": 34,
-      "customEmojiId": "5375456049765578111",
-      "centerColor": 7055740,
-      "edgeColor": 4094320,
-      "patternColor": 739379,
-      "textColor": 14218725,
-      "hex": {
-        "centerColor": "#6ba97c",
-        "edgeColor": "#3e7970",
-        "patternColor": "#0b4833",
-        "textColor": "#d8f5e5"
-      },
-      "rarityPermille": 9,
-      "originalRarityPermille": 10,
-      "rarity": 0.9,
-      "originalRarity": 1,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6ba97c-3e7970-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6ba97c-3e7970-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6ba97c-3e7970-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/pine-green.json"
-    },
-    {
-      "type": "backdrop",
       "slug": "seal-brown",
       "name": "Seal Brown",
       "backdropId": 64,
@@ -404,67 +404,67 @@
     },
     {
       "type": "backdrop",
-      "slug": "tactical-pine",
-      "name": "Tactical Pine",
-      "backdropId": 61,
-      "customEmojiId": "5375347412862793082",
-      "centerColor": 4489835,
-      "edgeColor": 3105641,
-      "patternColor": 9764,
-      "textColor": 12052179,
+      "slug": "english-violet",
+      "name": "English Violet",
+      "backdropId": 32,
+      "customEmojiId": "5377317497181595389",
+      "centerColor": 11634363,
+      "edgeColor": 8870545,
+      "patternColor": 5513823,
+      "textColor": 15124461,
       "hex": {
-        "centerColor": "#44826b",
-        "edgeColor": "#2f6369",
-        "patternColor": "#002624",
-        "textColor": "#b7e6d3"
-      },
-      "rarityPermille": 9,
-      "originalRarityPermille": 12,
-      "rarity": 0.9,
-      "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/44826b-2f6369-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/44826b-2f6369-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/44826b-2f6369-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/tactical-pine.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "desert-sand",
-      "name": "Desert Sand",
-      "backdropId": 38,
-      "customEmojiId": "5375295684276677732",
-      "centerColor": 11771778,
-      "edgeColor": 8287067,
-      "patternColor": 5260329,
-      "textColor": 15918541,
-      "hex": {
-        "centerColor": "#b39f82",
-        "edgeColor": "#7e735b",
-        "patternColor": "#504429",
-        "textColor": "#f2e5cd"
+        "centerColor": "#b186bb",
+        "edgeColor": "#875a91",
+        "patternColor": "#54225f",
+        "textColor": "#e6c7ed"
       },
       "rarityPermille": 10,
       "originalRarityPermille": 10,
       "rarity": 1,
       "originalRarity": 1,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b39f82-7e735b-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b186bb-875a91-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b39f82-7e735b-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b39f82-7e735b-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b186bb-875a91-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b186bb-875a91-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/desert-sand.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/english-violet.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "fire-engine",
+      "name": "Fire Engine",
+      "backdropId": 73,
+      "customEmojiId": "5375497006573710335",
+      "centerColor": 15753039,
+      "edgeColor": 12859721,
+      "patternColor": 6881289,
+      "textColor": 16758694,
+      "hex": {
+        "centerColor": "#f05f4f",
+        "edgeColor": "#c43949",
+        "patternColor": "#690009",
+        "textColor": "#ffb7a6"
+      },
+      "rarityPermille": 10,
+      "originalRarityPermille": 10,
+      "rarity": 1,
+      "originalRarity": 1,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/f05f4f-c43949-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/f05f4f-c43949-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/f05f4f-c43949-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/fire-engine.json"
     },
     {
       "type": "backdrop",
@@ -532,6 +532,38 @@
     },
     {
       "type": "backdrop",
+      "slug": "khaki-green",
+      "name": "Khaki Green",
+      "backdropId": 37,
+      "customEmojiId": "5377549107587998846",
+      "centerColor": 11382896,
+      "edgeColor": 7044436,
+      "patternColor": 3756059,
+      "textColor": 13887163,
+      "hex": {
+        "centerColor": "#adb070",
+        "edgeColor": "#6b7d54",
+        "patternColor": "#39501b",
+        "textColor": "#d3e6bb"
+      },
+      "rarityPermille": 10,
+      "originalRarityPermille": 10,
+      "rarity": 1,
+      "originalRarity": 1,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/adb070-6b7d54-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/adb070-6b7d54-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/adb070-6b7d54-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/khaki-green.json"
+    },
+    {
+      "type": "backdrop",
       "slug": "satin-gold",
       "name": "Satin Gold",
       "backdropId": 19,
@@ -596,6 +628,102 @@
     },
     {
       "type": "backdrop",
+      "slug": "tactical-pine",
+      "name": "Tactical Pine",
+      "backdropId": 61,
+      "customEmojiId": "5375347412862793082",
+      "centerColor": 4489835,
+      "edgeColor": 3105641,
+      "patternColor": 9764,
+      "textColor": 12052179,
+      "hex": {
+        "centerColor": "#44826b",
+        "edgeColor": "#2f6369",
+        "patternColor": "#002624",
+        "textColor": "#b7e6d3"
+      },
+      "rarityPermille": 10,
+      "originalRarityPermille": 12,
+      "rarity": 1,
+      "originalRarity": 1.2,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/44826b-2f6369-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/44826b-2f6369-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/44826b-2f6369-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/tactical-pine.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "turquoise",
+      "name": "Turquoise",
+      "backdropId": 55,
+      "customEmojiId": "5375084470669966301",
+      "centerColor": 6209720,
+      "edgeColor": 4035214,
+      "patternColor": 1135436,
+      "textColor": 12450034,
+      "hex": {
+        "centerColor": "#5ec0b8",
+        "edgeColor": "#3d928e",
+        "patternColor": "#11534c",
+        "textColor": "#bdf8f2"
+      },
+      "rarityPermille": 10,
+      "originalRarityPermille": 12,
+      "rarity": 1,
+      "originalRarity": 1.2,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5ec0b8-3d928e-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5ec0b8-3d928e-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5ec0b8-3d928e-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/turquoise.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "burnt-sienna",
+      "name": "Burnt Sienna",
+      "backdropId": 76,
+      "customEmojiId": "5377680275889219155",
+      "centerColor": 14053180,
+      "edgeColor": 11881261,
+      "patternColor": 7014658,
+      "textColor": 16764080,
+      "hex": {
+        "centerColor": "#d66f3c",
+        "edgeColor": "#b54b2d",
+        "patternColor": "#6b0902",
+        "textColor": "#ffccb0"
+      },
+      "rarityPermille": 11,
+      "originalRarityPermille": 12,
+      "rarity": 1.1,
+      "originalRarity": 1.2,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d66f3c-b54b2d-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d66f3c-b54b2d-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d66f3c-b54b2d-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/burnt-sienna.json"
+    },
+    {
+      "type": "backdrop",
       "slug": "chestnut",
       "name": "Chestnut",
       "backdropId": 58,
@@ -625,38 +753,6 @@
         "id": "5956308547863052791"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/chestnut.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "cobalt-blue",
-      "name": "Cobalt Blue",
-      "backdropId": 53,
-      "customEmojiId": "5375508658819986305",
-      "centerColor": 6326479,
-      "edgeColor": 5333688,
-      "patternColor": 1254524,
-      "textColor": 12768245,
-      "hex": {
-        "centerColor": "#6088cf",
-        "edgeColor": "#5162b8",
-        "patternColor": "#13247c",
-        "textColor": "#c2d3f5"
-      },
-      "rarityPermille": 11,
-      "originalRarityPermille": 12,
-      "rarity": 1.1,
-      "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6088cf-5162b8-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6088cf-5162b8-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6088cf-5162b8-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/cobalt-blue.json"
     },
     {
       "type": "backdrop",
@@ -724,35 +820,35 @@
     },
     {
       "type": "backdrop",
-      "slug": "english-violet",
-      "name": "English Violet",
-      "backdropId": 32,
-      "customEmojiId": "5377317497181595389",
-      "centerColor": 11634363,
-      "edgeColor": 8870545,
-      "patternColor": 5513823,
-      "textColor": 15124461,
+      "slug": "french-blue",
+      "name": "French Blue",
+      "backdropId": 54,
+      "customEmojiId": "5375333269535485469",
+      "centerColor": 6069188,
+      "edgeColor": 3634074,
+      "patternColor": 473948,
+      "textColor": 12706809,
       "hex": {
-        "centerColor": "#b186bb",
-        "edgeColor": "#875a91",
-        "patternColor": "#54225f",
-        "textColor": "#e6c7ed"
+        "centerColor": "#5c9bc4",
+        "edgeColor": "#37739a",
+        "patternColor": "#073b5c",
+        "textColor": "#c1e3f9"
       },
       "rarityPermille": 11,
-      "originalRarityPermille": 10,
+      "originalRarityPermille": 15,
       "rarity": 1.1,
-      "originalRarity": 1,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b186bb-875a91-square.svg",
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c9bc4-37739a-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b186bb-875a91-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b186bb-875a91-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c9bc4-37739a-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c9bc4-37739a-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/english-violet.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/french-blue.json"
     },
     {
       "type": "backdrop",
@@ -788,67 +884,35 @@
     },
     {
       "type": "backdrop",
-      "slug": "khaki-green",
-      "name": "Khaki Green",
-      "backdropId": 37,
-      "customEmojiId": "5377549107587998846",
-      "centerColor": 11382896,
-      "edgeColor": 7044436,
-      "patternColor": 3756059,
-      "textColor": 13887163,
+      "slug": "mystic-pearl",
+      "name": "Mystic Pearl",
+      "backdropId": 29,
+      "customEmojiId": "5375343865219805643",
+      "centerColor": 13667181,
+      "edgeColor": 11556720,
+      "patternColor": 10159398,
+      "textColor": 16702944,
       "hex": {
-        "centerColor": "#adb070",
-        "edgeColor": "#6b7d54",
-        "patternColor": "#39501b",
-        "textColor": "#d3e6bb"
-      },
-      "rarityPermille": 11,
-      "originalRarityPermille": 10,
-      "rarity": 1.1,
-      "originalRarity": 1,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/adb070-6b7d54-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/adb070-6b7d54-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/adb070-6b7d54-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/khaki-green.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "lavender",
-      "name": "Lavender",
-      "backdropId": 2,
-      "customEmojiId": "5375569106189712018",
-      "centerColor": 12028388,
-      "edgeColor": 9067196,
-      "patternColor": 5968043,
-      "textColor": 15258111,
-      "hex": {
-        "centerColor": "#b789e4",
-        "edgeColor": "#8a5abc",
-        "patternColor": "#5b10ab",
-        "textColor": "#e8d1ff"
+        "centerColor": "#d08b6d",
+        "edgeColor": "#b05770",
+        "patternColor": "#9b0526",
+        "textColor": "#fedde0"
       },
       "rarityPermille": 11,
       "originalRarityPermille": 12,
       "rarity": 1.1,
       "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b789e4-8a5abc-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d08b6d-b05770-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b789e4-8a5abc-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b789e4-8a5abc-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d08b6d-b05770-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d08b6d-b05770-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/lavender.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/mystic-pearl.json"
     },
     {
       "type": "backdrop",
@@ -1076,67 +1140,67 @@
     },
     {
       "type": "backdrop",
-      "slug": "turquoise",
-      "name": "Turquoise",
-      "backdropId": 55,
-      "customEmojiId": "5375084470669966301",
-      "centerColor": 6209720,
-      "edgeColor": 4035214,
-      "patternColor": 1135436,
-      "textColor": 12450034,
+      "slug": "cobalt-blue",
+      "name": "Cobalt Blue",
+      "backdropId": 53,
+      "customEmojiId": "5375508658819986305",
+      "centerColor": 6326479,
+      "edgeColor": 5333688,
+      "patternColor": 1254524,
+      "textColor": 12768245,
       "hex": {
-        "centerColor": "#5ec0b8",
-        "edgeColor": "#3d928e",
-        "patternColor": "#11534c",
-        "textColor": "#bdf8f2"
-      },
-      "rarityPermille": 11,
-      "originalRarityPermille": 12,
-      "rarity": 1.1,
-      "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5ec0b8-3d928e-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5ec0b8-3d928e-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5ec0b8-3d928e-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/turquoise.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "burnt-sienna",
-      "name": "Burnt Sienna",
-      "backdropId": 76,
-      "customEmojiId": "5377680275889219155",
-      "centerColor": 14053180,
-      "edgeColor": 11881261,
-      "patternColor": 7014658,
-      "textColor": 16764080,
-      "hex": {
-        "centerColor": "#d66f3c",
-        "edgeColor": "#b54b2d",
-        "patternColor": "#6b0902",
-        "textColor": "#ffccb0"
+        "centerColor": "#6088cf",
+        "edgeColor": "#5162b8",
+        "patternColor": "#13247c",
+        "textColor": "#c2d3f5"
       },
       "rarityPermille": 12,
       "originalRarityPermille": 12,
       "rarity": 1.2,
       "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d66f3c-b54b2d-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6088cf-5162b8-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d66f3c-b54b2d-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d66f3c-b54b2d-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6088cf-5162b8-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6088cf-5162b8-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/burnt-sienna.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/cobalt-blue.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "cyberpunk",
+      "name": "Cyberpunk",
+      "backdropId": 3,
+      "customEmojiId": "5375292097978986361",
+      "centerColor": 8753139,
+      "edgeColor": 8806355,
+      "patternColor": 4397222,
+      "textColor": 14735871,
+      "hex": {
+        "centerColor": "#858ff3",
+        "edgeColor": "#865fd3",
+        "patternColor": "#4318a6",
+        "textColor": "#e0d9ff"
+      },
+      "rarityPermille": 12,
+      "originalRarityPermille": 15,
+      "rarity": 1.2,
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/858ff3-865fd3-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/858ff3-865fd3-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/858ff3-865fd3-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/cyberpunk.json"
     },
     {
       "type": "backdrop",
@@ -1172,38 +1236,6 @@
     },
     {
       "type": "backdrop",
-      "slug": "french-blue",
-      "name": "French Blue",
-      "backdropId": 54,
-      "customEmojiId": "5375333269535485469",
-      "centerColor": 6069188,
-      "edgeColor": 3634074,
-      "patternColor": 473948,
-      "textColor": 12706809,
-      "hex": {
-        "centerColor": "#5c9bc4",
-        "edgeColor": "#37739a",
-        "patternColor": "#073b5c",
-        "textColor": "#c1e3f9"
-      },
-      "rarityPermille": 12,
-      "originalRarityPermille": 15,
-      "rarity": 1.2,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c9bc4-37739a-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c9bc4-37739a-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c9bc4-37739a-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/french-blue.json"
-    },
-    {
-      "type": "backdrop",
       "slug": "french-violet",
       "name": "French Violet",
       "backdropId": 79,
@@ -1233,6 +1265,38 @@
         "id": "5956308547863052791"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/french-violet.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "lavender",
+      "name": "Lavender",
+      "backdropId": 2,
+      "customEmojiId": "5375569106189712018",
+      "centerColor": 12028388,
+      "edgeColor": 9067196,
+      "patternColor": 5968043,
+      "textColor": 15258111,
+      "hex": {
+        "centerColor": "#b789e4",
+        "edgeColor": "#8a5abc",
+        "patternColor": "#5b10ab",
+        "textColor": "#e8d1ff"
+      },
+      "rarityPermille": 12,
+      "originalRarityPermille": 12,
+      "rarity": 1.2,
+      "originalRarity": 1.2,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b789e4-8a5abc-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b789e4-8a5abc-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b789e4-8a5abc-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/lavender.json"
     },
     {
       "type": "backdrop",
@@ -1268,99 +1332,35 @@
     },
     {
       "type": "backdrop",
-      "slug": "marine-blue",
-      "name": "Marine Blue",
-      "backdropId": 60,
-      "customEmojiId": "5375439277918288314",
-      "centerColor": 5138588,
-      "edgeColor": 3885946,
-      "patternColor": 67617,
-      "textColor": 12307442,
+      "slug": "orange",
+      "name": "Orange",
+      "backdropId": 23,
+      "customEmojiId": "5375479315603420454",
+      "centerColor": 13736506,
+      "edgeColor": 12611399,
+      "patternColor": 10303751,
+      "textColor": 16769475,
       "hex": {
-        "centerColor": "#4e689c",
-        "edgeColor": "#3b4b7a",
-        "patternColor": "#010821",
-        "textColor": "#bbcbf2"
+        "centerColor": "#d19a3a",
+        "edgeColor": "#c06f47",
+        "patternColor": "#9d3907",
+        "textColor": "#ffe1c3"
       },
       "rarityPermille": 12,
       "originalRarityPermille": 12,
       "rarity": 1.2,
       "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d19a3a-c06f47-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d19a3a-c06f47-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d19a3a-c06f47-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/marine-blue.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "midnight-blue",
-      "name": "Midnight Blue",
-      "backdropId": 48,
-      "customEmojiId": "5375050733701852215",
-      "centerColor": 6056325,
-      "edgeColor": 3489879,
-      "patternColor": 199192,
-      "textColor": 12569824,
-      "hex": {
-        "centerColor": "#5c6985",
-        "edgeColor": "#354057",
-        "patternColor": "#030a18",
-        "textColor": "#bfcce0"
-      },
-      "rarityPermille": 12,
-      "originalRarityPermille": 15,
-      "rarity": 1.2,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c6985-354057-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c6985-354057-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c6985-354057-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/midnight-blue.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "mystic-pearl",
-      "name": "Mystic Pearl",
-      "backdropId": 29,
-      "customEmojiId": "5375343865219805643",
-      "centerColor": 13667181,
-      "edgeColor": 11556720,
-      "patternColor": 10159398,
-      "textColor": 16702944,
-      "hex": {
-        "centerColor": "#d08b6d",
-        "edgeColor": "#b05770",
-        "patternColor": "#9b0526",
-        "textColor": "#fedde0"
-      },
-      "rarityPermille": 12,
-      "originalRarityPermille": 12,
-      "rarity": 1.2,
-      "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d08b6d-b05770-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d08b6d-b05770-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d08b6d-b05770-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/mystic-pearl.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/orange.json"
     },
     {
       "type": "backdrop",
@@ -1396,38 +1396,6 @@
     },
     {
       "type": "backdrop",
-      "slug": "platinum",
-      "name": "Platinum",
-      "backdropId": 42,
-      "customEmojiId": "5375209243764877171",
-      "centerColor": 11710119,
-      "edgeColor": 8946814,
-      "patternColor": 4012077,
-      "textColor": 15329250,
-      "hex": {
-        "centerColor": "#b2aea7",
-        "edgeColor": "#88847e",
-        "patternColor": "#3d382d",
-        "textColor": "#e9e7e2"
-      },
-      "rarityPermille": 12,
-      "originalRarityPermille": 10,
-      "rarity": 1.2,
-      "originalRarity": 1,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b2aea7-88847e-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b2aea7-88847e-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b2aea7-88847e-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/platinum.json"
-    },
-    {
-      "type": "backdrop",
       "slug": "aquamarine",
       "name": "Aquamarine",
       "backdropId": 11,
@@ -1457,6 +1425,38 @@
         "id": "5956308547863052791"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/aquamarine.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "azure-blue",
+      "name": "Azure Blue",
+      "backdropId": 9,
+      "customEmojiId": "5375057773153254940",
+      "centerColor": 6140363,
+      "edgeColor": 4492203,
+      "patternColor": 151668,
+      "textColor": 11922687,
+      "hex": {
+        "centerColor": "#5db1cb",
+        "edgeColor": "#448bab",
+        "patternColor": "#025074",
+        "textColor": "#b5ecff"
+      },
+      "rarityPermille": 13,
+      "originalRarityPermille": 12,
+      "rarity": 1.3,
+      "originalRarity": 1.2,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5db1cb-448bab-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5db1cb-448bab-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5db1cb-448bab-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/azure-blue.json"
     },
     {
       "type": "backdrop",
@@ -1492,35 +1492,35 @@
     },
     {
       "type": "backdrop",
-      "slug": "carrot-juice",
-      "name": "Carrot Juice",
-      "backdropId": 24,
-      "customEmojiId": "5377603262830633515",
-      "centerColor": 14391399,
-      "edgeColor": 13070159,
-      "patternColor": 9314560,
-      "textColor": 16766922,
+      "slug": "celtic-blue",
+      "name": "Celtic Blue",
+      "backdropId": 74,
+      "customEmojiId": "5375186931409777211",
+      "centerColor": 4569325,
+      "edgeColor": 3704537,
+      "patternColor": 16005,
+      "textColor": 12773375,
       "hex": {
-        "centerColor": "#db9867",
-        "edgeColor": "#c76f4f",
-        "patternColor": "#8e2100",
-        "textColor": "#ffd7ca"
+        "centerColor": "#45b8ed",
+        "edgeColor": "#3886d9",
+        "patternColor": "#003e85",
+        "textColor": "#c2e7ff"
       },
       "rarityPermille": 13,
       "originalRarityPermille": 15,
       "rarity": 1.3,
       "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/db9867-c76f4f-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/45b8ed-3886d9-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/db9867-c76f4f-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/db9867-c76f4f-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/45b8ed-3886d9-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/45b8ed-3886d9-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/carrot-juice.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/celtic-blue.json"
     },
     {
       "type": "backdrop",
@@ -1553,70 +1553,6 @@
         "id": "5956308547863052791"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/chocolate.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "cyberpunk",
-      "name": "Cyberpunk",
-      "backdropId": 3,
-      "customEmojiId": "5375292097978986361",
-      "centerColor": 8753139,
-      "edgeColor": 8806355,
-      "patternColor": 4397222,
-      "textColor": 14735871,
-      "hex": {
-        "centerColor": "#858ff3",
-        "edgeColor": "#865fd3",
-        "patternColor": "#4318a6",
-        "textColor": "#e0d9ff"
-      },
-      "rarityPermille": 13,
-      "originalRarityPermille": 15,
-      "rarity": 1.3,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/858ff3-865fd3-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/858ff3-865fd3-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/858ff3-865fd3-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/cyberpunk.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "dark-green",
-      "name": "Dark Green",
-      "backdropId": 63,
-      "customEmojiId": "5375600953372209854",
-      "centerColor": 5333825,
-      "edgeColor": 2835759,
-      "patternColor": 1281,
-      "textColor": 12571049,
-      "hex": {
-        "centerColor": "#516341",
-        "edgeColor": "#2b452f",
-        "patternColor": "#000501",
-        "textColor": "#bfd1a9"
-      },
-      "rarityPermille": 13,
-      "originalRarityPermille": 15,
-      "rarity": 1.3,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/516341-2b452f-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/516341-2b452f-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/516341-2b452f-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/dark-green.json"
     },
     {
       "type": "backdrop",
@@ -1684,67 +1620,99 @@
     },
     {
       "type": "backdrop",
-      "slug": "orange",
-      "name": "Orange",
-      "backdropId": 23,
-      "customEmojiId": "5375479315603420454",
-      "centerColor": 13736506,
-      "edgeColor": 12611399,
-      "patternColor": 10303751,
-      "textColor": 16769475,
+      "slug": "marine-blue",
+      "name": "Marine Blue",
+      "backdropId": 60,
+      "customEmojiId": "5375439277918288314",
+      "centerColor": 5138588,
+      "edgeColor": 3885946,
+      "patternColor": 67617,
+      "textColor": 12307442,
       "hex": {
-        "centerColor": "#d19a3a",
-        "edgeColor": "#c06f47",
-        "patternColor": "#9d3907",
-        "textColor": "#ffe1c3"
+        "centerColor": "#4e689c",
+        "edgeColor": "#3b4b7a",
+        "patternColor": "#010821",
+        "textColor": "#bbcbf2"
       },
       "rarityPermille": 13,
       "originalRarityPermille": 12,
       "rarity": 1.3,
       "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d19a3a-c06f47-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d19a3a-c06f47-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/d19a3a-c06f47-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4e689c-3b4b7a-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/orange.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/marine-blue.json"
     },
     {
       "type": "backdrop",
-      "slug": "azure-blue",
-      "name": "Azure Blue",
-      "backdropId": 9,
-      "customEmojiId": "5375057773153254940",
-      "centerColor": 6140363,
-      "edgeColor": 4492203,
-      "patternColor": 151668,
-      "textColor": 11922687,
+      "slug": "midnight-blue",
+      "name": "Midnight Blue",
+      "backdropId": 48,
+      "customEmojiId": "5375050733701852215",
+      "centerColor": 6056325,
+      "edgeColor": 3489879,
+      "patternColor": 199192,
+      "textColor": 12569824,
       "hex": {
-        "centerColor": "#5db1cb",
-        "edgeColor": "#448bab",
-        "patternColor": "#025074",
-        "textColor": "#b5ecff"
+        "centerColor": "#5c6985",
+        "edgeColor": "#354057",
+        "patternColor": "#030a18",
+        "textColor": "#bfcce0"
       },
-      "rarityPermille": 14,
-      "originalRarityPermille": 12,
-      "rarity": 1.4,
-      "originalRarity": 1.2,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5db1cb-448bab-square.svg",
+      "rarityPermille": 13,
+      "originalRarityPermille": 15,
+      "rarity": 1.3,
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c6985-354057-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5db1cb-448bab-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5db1cb-448bab-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c6985-354057-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/5c6985-354057-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/azure-blue.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/midnight-blue.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "platinum",
+      "name": "Platinum",
+      "backdropId": 42,
+      "customEmojiId": "5375209243764877171",
+      "centerColor": 11710119,
+      "edgeColor": 8946814,
+      "patternColor": 4012077,
+      "textColor": 15329250,
+      "hex": {
+        "centerColor": "#b2aea7",
+        "edgeColor": "#88847e",
+        "patternColor": "#3d382d",
+        "textColor": "#e9e7e2"
+      },
+      "rarityPermille": 13,
+      "originalRarityPermille": 10,
+      "rarity": 1.3,
+      "originalRarity": 1,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b2aea7-88847e-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b2aea7-88847e-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/b2aea7-88847e-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/platinum.json"
     },
     {
       "type": "backdrop",
@@ -1812,67 +1780,67 @@
     },
     {
       "type": "backdrop",
-      "slug": "celtic-blue",
-      "name": "Celtic Blue",
-      "backdropId": 74,
-      "customEmojiId": "5375186931409777211",
-      "centerColor": 4569325,
-      "edgeColor": 3704537,
-      "patternColor": 16005,
-      "textColor": 12773375,
+      "slug": "carrot-juice",
+      "name": "Carrot Juice",
+      "backdropId": 24,
+      "customEmojiId": "5377603262830633515",
+      "centerColor": 14391399,
+      "edgeColor": 13070159,
+      "patternColor": 9314560,
+      "textColor": 16766922,
       "hex": {
-        "centerColor": "#45b8ed",
-        "edgeColor": "#3886d9",
-        "patternColor": "#003e85",
-        "textColor": "#c2e7ff"
+        "centerColor": "#db9867",
+        "edgeColor": "#c76f4f",
+        "patternColor": "#8e2100",
+        "textColor": "#ffd7ca"
       },
       "rarityPermille": 14,
       "originalRarityPermille": 15,
       "rarity": 1.4,
       "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/45b8ed-3886d9-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/db9867-c76f4f-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/45b8ed-3886d9-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/45b8ed-3886d9-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/db9867-c76f4f-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/db9867-c76f4f-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/celtic-blue.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/carrot-juice.json"
     },
     {
       "type": "backdrop",
-      "slug": "onyx-black",
-      "name": "Onyx Black",
-      "backdropId": 49,
-      "customEmojiId": "5377775263385937055",
-      "centerColor": 5067348,
-      "edgeColor": 3225144,
-      "patternColor": 0,
-      "textColor": 11119533,
+      "slug": "dark-green",
+      "name": "Dark Green",
+      "backdropId": 63,
+      "customEmojiId": "5375600953372209854",
+      "centerColor": 5333825,
+      "edgeColor": 2835759,
+      "patternColor": 1281,
+      "textColor": 12571049,
       "hex": {
-        "centerColor": "#4d5254",
-        "edgeColor": "#313638",
-        "patternColor": "#000000",
-        "textColor": "#a9abad"
+        "centerColor": "#516341",
+        "edgeColor": "#2b452f",
+        "patternColor": "#000501",
+        "textColor": "#bfd1a9"
       },
       "rarityPermille": 14,
-      "originalRarityPermille": 10,
+      "originalRarityPermille": 15,
       "rarity": 1.4,
-      "originalRarity": 1,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4d5254-313638-square.svg",
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/516341-2b452f-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4d5254-313638-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4d5254-313638-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/516341-2b452f-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/516341-2b452f-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/onyx-black.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/dark-green.json"
     },
     {
       "type": "backdrop",
@@ -1937,6 +1905,38 @@
         "id": "5956308547863052791"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/roman-silver.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "sapphire",
+      "name": "Sapphire",
+      "backdropId": 7,
+      "customEmojiId": "5377394836657695827",
+      "centerColor": 5809096,
+      "edgeColor": 5470658,
+      "patternColor": 869814,
+      "textColor": 12705535,
+      "hex": {
+        "centerColor": "#58a3c8",
+        "edgeColor": "#5379c2",
+        "patternColor": "#0d45b6",
+        "textColor": "#c1deff"
+      },
+      "rarityPermille": 14,
+      "originalRarityPermille": 15,
+      "rarity": 1.4,
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58a3c8-5379c2-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58a3c8-5379c2-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58a3c8-5379c2-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/sapphire.json"
     },
     {
       "type": "backdrop",
@@ -2100,67 +2100,35 @@
     },
     {
       "type": "backdrop",
-      "slug": "sapphire",
-      "name": "Sapphire",
-      "backdropId": 7,
-      "customEmojiId": "5377394836657695827",
-      "centerColor": 5809096,
-      "edgeColor": 5470658,
-      "patternColor": 869814,
-      "textColor": 12705535,
+      "slug": "onyx-black",
+      "name": "Onyx Black",
+      "backdropId": 49,
+      "customEmojiId": "5377775263385937055",
+      "centerColor": 5067348,
+      "edgeColor": 3225144,
+      "patternColor": 0,
+      "textColor": 11119533,
       "hex": {
-        "centerColor": "#58a3c8",
-        "edgeColor": "#5379c2",
-        "patternColor": "#0d45b6",
-        "textColor": "#c1deff"
+        "centerColor": "#4d5254",
+        "edgeColor": "#313638",
+        "patternColor": "#000000",
+        "textColor": "#a9abad"
       },
       "rarityPermille": 15,
-      "originalRarityPermille": 15,
+      "originalRarityPermille": 10,
       "rarity": 1.5,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58a3c8-5379c2-square.svg",
+      "originalRarity": 1,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4d5254-313638-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58a3c8-5379c2-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/58a3c8-5379c2-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4d5254-313638-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/4d5254-313638-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/sapphire.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "burgundy",
-      "name": "Burgundy",
-      "backdropId": 46,
-      "customEmojiId": "5375243216956193305",
-      "centerColor": 10706534,
-      "edgeColor": 7160138,
-      "patternColor": 3408647,
-      "textColor": 15187136,
-      "hex": {
-        "centerColor": "#a35e66",
-        "edgeColor": "#6d414a",
-        "patternColor": "#340307",
-        "textColor": "#e7bcc0"
-      },
-      "rarityPermille": 16,
-      "originalRarityPermille": 15,
-      "rarity": 1.6,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/a35e66-6d414a-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/a35e66-6d414a-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/a35e66-6d414a-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/burgundy.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/onyx-black.json"
     },
     {
       "type": "backdrop",
@@ -2193,38 +2161,6 @@
         "id": "5956308547863052791"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/carmine.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "coral-red",
-      "name": "Coral Red",
-      "backdropId": 25,
-      "customEmojiId": "5377303611552326657",
-      "centerColor": 14322027,
-      "edgeColor": 12870991,
-      "patternColor": 8983040,
-      "textColor": 16767442,
-      "hex": {
-        "centerColor": "#da896b",
-        "edgeColor": "#c4654f",
-        "patternColor": "#891200",
-        "textColor": "#ffd9d2"
-      },
-      "rarityPermille": 16,
-      "originalRarityPermille": 15,
-      "rarity": 1.6,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/da896b-c4654f-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/da896b-c4654f-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/da896b-c4654f-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/coral-red.json"
     },
     {
       "type": "backdrop",
@@ -2324,6 +2260,38 @@
     },
     {
       "type": "backdrop",
+      "slug": "pacific-green",
+      "name": "Pacific Green",
+      "backdropId": 12,
+      "customEmojiId": "5375523141449707206",
+      "centerColor": 7325587,
+      "edgeColor": 3906692,
+      "patternColor": 24905,
+      "textColor": 13041648,
+      "hex": {
+        "centerColor": "#6fc793",
+        "edgeColor": "#3b9c84",
+        "patternColor": "#006149",
+        "textColor": "#c6fff0"
+      },
+      "rarityPermille": 16,
+      "originalRarityPermille": 15,
+      "rarity": 1.6,
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6fc793-3b9c84-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6fc793-3b9c84-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6fc793-3b9c84-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/pacific-green.json"
+    },
+    {
+      "type": "backdrop",
       "slug": "pure-gold",
       "name": "Pure Gold",
       "backdropId": 20,
@@ -2388,35 +2356,99 @@
     },
     {
       "type": "backdrop",
-      "slug": "ivory-white",
-      "name": "Ivory White",
-      "backdropId": 41,
-      "customEmojiId": "5375500438252580046",
-      "centerColor": 12236465,
-      "edgeColor": 10591639,
-      "patternColor": 6709074,
-      "textColor": 16119026,
+      "slug": "black",
+      "name": "Black",
+      "backdropId": 0,
+      "customEmojiId": "5377437666071568792",
+      "centerColor": 3553080,
+      "edgeColor": 921359,
+      "patternColor": 7104616,
+      "textColor": 9211793,
       "hex": {
-        "centerColor": "#bab6b1",
-        "edgeColor": "#a19d97",
-        "patternColor": "#665f52",
-        "textColor": "#f5f4f2"
+        "centerColor": "#363738",
+        "edgeColor": "#0e0f0f",
+        "patternColor": "#6c6868",
+        "textColor": "#8c8f91"
       },
       "rarityPermille": 17,
-      "originalRarityPermille": 15,
+      "originalRarityPermille": 18,
       "rarity": 1.7,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/bab6b1-a19d97-square.svg",
+      "originalRarity": 1.8,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/363738-0e0f0f-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/bab6b1-a19d97-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/bab6b1-a19d97-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/363738-0e0f0f-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/363738-0e0f0f-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/ivory-white.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/black.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "burgundy",
+      "name": "Burgundy",
+      "backdropId": 46,
+      "customEmojiId": "5375243216956193305",
+      "centerColor": 10706534,
+      "edgeColor": 7160138,
+      "patternColor": 3408647,
+      "textColor": 15187136,
+      "hex": {
+        "centerColor": "#a35e66",
+        "edgeColor": "#6d414a",
+        "patternColor": "#340307",
+        "textColor": "#e7bcc0"
+      },
+      "rarityPermille": 17,
+      "originalRarityPermille": 15,
+      "rarity": 1.7,
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/a35e66-6d414a-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/a35e66-6d414a-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/a35e66-6d414a-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/burgundy.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "coral-red",
+      "name": "Coral Red",
+      "backdropId": 25,
+      "customEmojiId": "5377303611552326657",
+      "centerColor": 14322027,
+      "edgeColor": 12870991,
+      "patternColor": 8983040,
+      "textColor": 16767442,
+      "hex": {
+        "centerColor": "#da896b",
+        "edgeColor": "#c4654f",
+        "patternColor": "#891200",
+        "textColor": "#ffd9d2"
+      },
+      "rarityPermille": 17,
+      "originalRarityPermille": 15,
+      "rarity": 1.7,
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/da896b-c4654f-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/da896b-c4654f-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/da896b-c4654f-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/coral-red.json"
     },
     {
       "type": "backdrop",
@@ -2452,35 +2484,67 @@
     },
     {
       "type": "backdrop",
-      "slug": "pacific-green",
-      "name": "Pacific Green",
-      "backdropId": 12,
-      "customEmojiId": "5375523141449707206",
-      "centerColor": 7325587,
-      "edgeColor": 3906692,
-      "patternColor": 24905,
-      "textColor": 13041648,
+      "slug": "ivory-white",
+      "name": "Ivory White",
+      "backdropId": 41,
+      "customEmojiId": "5375500438252580046",
+      "centerColor": 12236465,
+      "edgeColor": 10591639,
+      "patternColor": 6709074,
+      "textColor": 16119026,
       "hex": {
-        "centerColor": "#6fc793",
-        "edgeColor": "#3b9c84",
-        "patternColor": "#006149",
-        "textColor": "#c6fff0"
+        "centerColor": "#bab6b1",
+        "edgeColor": "#a19d97",
+        "patternColor": "#665f52",
+        "textColor": "#f5f4f2"
       },
-      "rarityPermille": 17,
+      "rarityPermille": 18,
       "originalRarityPermille": 15,
-      "rarity": 1.7,
+      "rarity": 1.8,
       "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6fc793-3b9c84-square.svg",
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/bab6b1-a19d97-square.svg",
       "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6fc793-3b9c84-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/6fc793-3b9c84-square.svg"
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/bab6b1-a19d97-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/bab6b1-a19d97-square.svg"
       },
       "gift": {
         "slug": "hoarsehorse",
         "name": "Hoarse Horse",
         "id": "5956308547863052791"
       },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/pacific-green.json"
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/ivory-white.json"
+    },
+    {
+      "type": "backdrop",
+      "slug": "purple",
+      "name": "Purple",
+      "backdropId": 51,
+      "customEmojiId": "5375106490967289982",
+      "centerColor": 11431086,
+      "edgeColor": 8669060,
+      "patternColor": 4656199,
+      "textColor": 15977459,
+      "hex": {
+        "centerColor": "#ae6cae",
+        "edgeColor": "#844784",
+        "patternColor": "#470c47",
+        "textColor": "#f3cbf3"
+      },
+      "rarityPermille": 18,
+      "originalRarityPermille": 15,
+      "rarity": 1.8,
+      "originalRarity": 1.5,
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ae6cae-844784-square.svg",
+      "assets": {
+        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ae6cae-844784-circle.svg",
+        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ae6cae-844784-square.svg"
+      },
+      "gift": {
+        "slug": "hoarsehorse",
+        "name": "Hoarse Horse",
+        "id": "5956308547863052791"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/purple.json"
     },
     {
       "type": "backdrop",
@@ -2513,70 +2577,6 @@
         "id": "5956308547863052791"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/amber.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "black",
-      "name": "Black",
-      "backdropId": 0,
-      "customEmojiId": "5377437666071568792",
-      "centerColor": 3553080,
-      "edgeColor": 921359,
-      "patternColor": 7104616,
-      "textColor": 9211793,
-      "hex": {
-        "centerColor": "#363738",
-        "edgeColor": "#0e0f0f",
-        "patternColor": "#6c6868",
-        "textColor": "#8c8f91"
-      },
-      "rarityPermille": 19,
-      "originalRarityPermille": 18,
-      "rarity": 1.9,
-      "originalRarity": 1.8,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/363738-0e0f0f-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/363738-0e0f0f-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/363738-0e0f0f-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/black.json"
-    },
-    {
-      "type": "backdrop",
-      "slug": "purple",
-      "name": "Purple",
-      "backdropId": 51,
-      "customEmojiId": "5375106490967289982",
-      "centerColor": 11431086,
-      "edgeColor": 8669060,
-      "patternColor": 4656199,
-      "textColor": 15977459,
-      "hex": {
-        "centerColor": "#ae6cae",
-        "edgeColor": "#844784",
-        "patternColor": "#470c47",
-        "textColor": "#f3cbf3"
-      },
-      "rarityPermille": 19,
-      "originalRarityPermille": 15,
-      "rarity": 1.9,
-      "originalRarity": 1.5,
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ae6cae-844784-square.svg",
-      "assets": {
-        "circleSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ae6cae-844784-circle.svg",
-        "squareSvg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/assets/backdrops/ae6cae-844784-square.svg"
-      },
-      "gift": {
-        "slug": "hoarsehorse",
-        "name": "Hoarse Horse",
-        "id": "5956308547863052791"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/hoarsehorse/backdrops/purple.json"
     }
   ]
 }

@@ -954,18 +954,6 @@ export const models = [
     }
   },
   {
-    "name": "Tiger",
-    "customEmojiId": "5354812920817562547",
-    "rarityPermille": 8,
-    "originalRarityPermille": 12,
-    "rarity": 0.8,
-    "originalRarity": 1.2,
-    "assets": {
-      "svg": "gifts/resistancedog/assets/models/tiger.svg",
-      "tgs": "gifts/resistancedog/assets/models/tiger.tgs"
-    }
-  },
-  {
     "name": "Valhalla",
     "customEmojiId": "5357359080509846036",
     "rarityPermille": 8,
@@ -1026,6 +1014,18 @@ export const models = [
     }
   },
   {
+    "name": "Mad Dog",
+    "customEmojiId": "5357045294494167237",
+    "rarityPermille": 9,
+    "originalRarityPermille": 14,
+    "rarity": 0.9,
+    "originalRarity": 1.4,
+    "assets": {
+      "svg": "gifts/resistancedog/assets/models/mad-dog.svg",
+      "tgs": "gifts/resistancedog/assets/models/mad-dog.tgs"
+    }
+  },
+  {
     "name": "Road Devil",
     "customEmojiId": "5357551950311238216",
     "rarityPermille": 9,
@@ -1059,6 +1059,18 @@ export const models = [
     "assets": {
       "svg": "gifts/resistancedog/assets/models/squid-guard.svg",
       "tgs": "gifts/resistancedog/assets/models/squid-guard.tgs"
+    }
+  },
+  {
+    "name": "Tiger",
+    "customEmojiId": "5354812920817562547",
+    "rarityPermille": 9,
+    "originalRarityPermille": 12,
+    "rarity": 0.9,
+    "originalRarity": 1.2,
+    "assets": {
+      "svg": "gifts/resistancedog/assets/models/tiger.svg",
+      "tgs": "gifts/resistancedog/assets/models/tiger.tgs"
     }
   },
   {
@@ -1119,18 +1131,6 @@ export const models = [
     "assets": {
       "svg": "gifts/resistancedog/assets/models/desert-camo.svg",
       "tgs": "gifts/resistancedog/assets/models/desert-camo.tgs"
-    }
-  },
-  {
-    "name": "Mad Dog",
-    "customEmojiId": "5357045294494167237",
-    "rarityPermille": 10,
-    "originalRarityPermille": 14,
-    "rarity": 1,
-    "originalRarity": 1.4,
-    "assets": {
-      "svg": "gifts/resistancedog/assets/models/mad-dog.svg",
-      "tgs": "gifts/resistancedog/assets/models/mad-dog.tgs"
     }
   },
   {
@@ -2110,17 +2110,6 @@ export const patterns = [
     }
   },
   {
-    "name": "Eye of Horus",
-    "customEmojiId": "5199790332581021201",
-    "rarityPermille": 3,
-    "originalRarityPermille": 5,
-    "rarity": 0.3,
-    "originalRarity": 0.5,
-    "assets": {
-      "png": "gifts/resistancedog/assets/patterns/eye-of-horus.png"
-    }
-  },
-  {
     "name": "Fleur-de-lis",
     "customEmojiId": "5199655573687140713",
     "rarityPermille": 3,
@@ -2569,6 +2558,17 @@ export const patterns = [
     "originalRarity": null,
     "assets": {
       "png": "gifts/resistancedog/assets/patterns/dolphin.png"
+    }
+  },
+  {
+    "name": "Eye of Horus",
+    "customEmojiId": "5199790332581021201",
+    "rarityPermille": 4,
+    "originalRarityPermille": 5,
+    "rarity": 0.4,
+    "originalRarity": 0.5,
+    "assets": {
+      "png": "gifts/resistancedog/assets/patterns/eye-of-horus.png"
     }
   },
   {
@@ -3386,17 +3386,6 @@ export const patterns = [
     }
   },
   {
-    "name": "Flying Dragon",
-    "customEmojiId": "5199467896501208139",
-    "rarityPermille": 5,
-    "originalRarityPermille": 5,
-    "rarity": 0.5,
-    "originalRarity": 0.5,
-    "assets": {
-      "png": "gifts/resistancedog/assets/patterns/flying-dragon.png"
-    }
-  },
-  {
     "name": "Geisha Fan",
     "customEmojiId": "5199432901107683017",
     "rarityPermille": 5,
@@ -4090,6 +4079,17 @@ export const patterns = [
     }
   },
   {
+    "name": "Flying Dragon",
+    "customEmojiId": "5199467896501208139",
+    "rarityPermille": 6,
+    "originalRarityPermille": 5,
+    "rarity": 0.6,
+    "originalRarity": 0.5,
+    "assets": {
+      "png": "gifts/resistancedog/assets/patterns/flying-dragon.png"
+    }
+  },
+  {
     "name": "Gem",
     "customEmojiId": "5199568523289988128",
     "rarityPermille": 6,
@@ -4222,6 +4222,17 @@ export const patterns = [
     }
   },
   {
+    "name": "Rhino Warrior",
+    "customEmojiId": "5199722768450487484",
+    "rarityPermille": 6,
+    "originalRarityPermille": null,
+    "rarity": 0.6,
+    "originalRarity": null,
+    "assets": {
+      "png": "gifts/resistancedog/assets/patterns/rhino-warrior.png"
+    }
+  },
+  {
     "name": "Shinto Shrine",
     "customEmojiId": "5199478432055988373",
     "rarityPermille": 6,
@@ -4264,44 +4275,10 @@ export const patterns = [
     "assets": {
       "png": "gifts/resistancedog/assets/patterns/banana.png"
     }
-  },
-  {
-    "name": "Rhino Warrior",
-    "customEmojiId": "5199722768450487484",
-    "rarityPermille": 7,
-    "originalRarityPermille": null,
-    "rarity": 0.7,
-    "originalRarity": null,
-    "assets": {
-      "png": "gifts/resistancedog/assets/patterns/rhino-warrior.png"
-    }
   }
 ] satisfies readonly GiftPattern[];
 
 export const backdrops = [
-  {
-    "name": "Deep Cyan",
-    "backdropId": 70,
-    "customEmojiId": "5377423312290868137",
-    "centerColor": 3257770,
-    "edgeColor": 1611161,
-    "patternColor": 20303,
-    "textColor": 13762557,
-    "hex": {
-      "centerColor": "#31b5aa",
-      "edgeColor": "#189599",
-      "patternColor": "#004f4f",
-      "textColor": "#d1fffd"
-    },
-    "rarityPermille": 5,
-    "originalRarityPermille": 7,
-    "rarity": 0.5,
-    "originalRarity": 0.7,
-    "assets": {
-      "circleSvg": "assets/backdrops/31b5aa-189599-circle.svg",
-      "squareSvg": "assets/backdrops/31b5aa-189599-square.svg"
-    }
-  },
   {
     "name": "Camo Green",
     "backdropId": 67,
@@ -4323,6 +4300,29 @@ export const backdrops = [
     "assets": {
       "circleSvg": "assets/backdrops/75944d-547341-circle.svg",
       "squareSvg": "assets/backdrops/75944d-547341-square.svg"
+    }
+  },
+  {
+    "name": "Deep Cyan",
+    "backdropId": 70,
+    "customEmojiId": "5377423312290868137",
+    "centerColor": 3257770,
+    "edgeColor": 1611161,
+    "patternColor": 20303,
+    "textColor": 13762557,
+    "hex": {
+      "centerColor": "#31b5aa",
+      "edgeColor": "#189599",
+      "patternColor": "#004f4f",
+      "textColor": "#d1fffd"
+    },
+    "rarityPermille": 6,
+    "originalRarityPermille": 7,
+    "rarity": 0.6,
+    "originalRarity": 0.7,
+    "assets": {
+      "circleSvg": "assets/backdrops/31b5aa-189599-circle.svg",
+      "squareSvg": "assets/backdrops/31b5aa-189599-square.svg"
     }
   },
   {
@@ -4438,6 +4438,29 @@ export const backdrops = [
     "assets": {
       "circleSvg": "assets/backdrops/6fc793-3b9c84-circle.svg",
       "squareSvg": "assets/backdrops/6fc793-3b9c84-square.svg"
+    }
+  },
+  {
+    "name": "Pistachio",
+    "backdropId": 36,
+    "customEmojiId": "5375280450027679837",
+    "centerColor": 9941116,
+    "edgeColor": 6062412,
+    "patternColor": 2639643,
+    "textColor": 14283465,
+    "hex": {
+      "centerColor": "#97b07c",
+      "edgeColor": "#5c814c",
+      "patternColor": "#28471b",
+      "textColor": "#d9f2c9"
+    },
+    "rarityPermille": 7,
+    "originalRarityPermille": 8,
+    "rarity": 0.7,
+    "originalRarity": 0.8,
+    "assets": {
+      "circleSvg": "assets/backdrops/97b07c-5c814c-circle.svg",
+      "squareSvg": "assets/backdrops/97b07c-5c814c-square.svg"
     }
   },
   {
@@ -4599,29 +4622,6 @@ export const backdrops = [
     "assets": {
       "circleSvg": "assets/backdrops/95b457-3d9755-circle.svg",
       "squareSvg": "assets/backdrops/95b457-3d9755-square.svg"
-    }
-  },
-  {
-    "name": "Pistachio",
-    "backdropId": 36,
-    "customEmojiId": "5375280450027679837",
-    "centerColor": 9941116,
-    "edgeColor": 6062412,
-    "patternColor": 2639643,
-    "textColor": 14283465,
-    "hex": {
-      "centerColor": "#97b07c",
-      "edgeColor": "#5c814c",
-      "patternColor": "#28471b",
-      "textColor": "#d9f2c9"
-    },
-    "rarityPermille": 8,
-    "originalRarityPermille": 8,
-    "rarity": 0.8,
-    "originalRarity": 0.8,
-    "assets": {
-      "circleSvg": "assets/backdrops/97b07c-5c814c-circle.svg",
-      "squareSvg": "assets/backdrops/97b07c-5c814c-square.svg"
     }
   },
   {
@@ -5384,6 +5384,29 @@ export const backdrops = [
     }
   },
   {
+    "name": "Carmine",
+    "backdropId": 77,
+    "customEmojiId": "5375573362502298464",
+    "centerColor": 14702410,
+    "edgeColor": 11024443,
+    "patternColor": 5177600,
+    "textColor": 16758701,
+    "hex": {
+      "centerColor": "#e0574a",
+      "edgeColor": "#a8383b",
+      "patternColor": "#4f0100",
+      "textColor": "#ffb7ad"
+    },
+    "rarityPermille": 14,
+    "originalRarityPermille": 12,
+    "rarity": 1.4,
+    "originalRarity": 1.2,
+    "assets": {
+      "circleSvg": "assets/backdrops/e0574a-a8383b-circle.svg",
+      "squareSvg": "assets/backdrops/e0574a-a8383b-square.svg"
+    }
+  },
+  {
     "name": "Cobalt Blue",
     "backdropId": 53,
     "customEmojiId": "5375508658819986305",
@@ -5545,29 +5568,6 @@ export const backdrops = [
     }
   },
   {
-    "name": "Carmine",
-    "backdropId": 77,
-    "customEmojiId": "5375573362502298464",
-    "centerColor": 14702410,
-    "edgeColor": 11024443,
-    "patternColor": 5177600,
-    "textColor": 16758701,
-    "hex": {
-      "centerColor": "#e0574a",
-      "edgeColor": "#a8383b",
-      "patternColor": "#4f0100",
-      "textColor": "#ffb7ad"
-    },
-    "rarityPermille": 15,
-    "originalRarityPermille": 12,
-    "rarity": 1.5,
-    "originalRarity": 1.2,
-    "assets": {
-      "circleSvg": "assets/backdrops/e0574a-a8383b-circle.svg",
-      "squareSvg": "assets/backdrops/e0574a-a8383b-square.svg"
-    }
-  },
-  {
     "name": "Indigo Dye",
     "backdropId": 47,
     "customEmojiId": "5375159374899604169",
@@ -5588,6 +5588,29 @@ export const backdrops = [
     "assets": {
       "circleSvg": "assets/backdrops/537991-416479-circle.svg",
       "squareSvg": "assets/backdrops/537991-416479-square.svg"
+    }
+  },
+  {
+    "name": "Marine Blue",
+    "backdropId": 60,
+    "customEmojiId": "5375439277918288314",
+    "centerColor": 5138588,
+    "edgeColor": 3885946,
+    "patternColor": 67617,
+    "textColor": 12307442,
+    "hex": {
+      "centerColor": "#4e689c",
+      "edgeColor": "#3b4b7a",
+      "patternColor": "#010821",
+      "textColor": "#bbcbf2"
+    },
+    "rarityPermille": 15,
+    "originalRarityPermille": 14,
+    "rarity": 1.5,
+    "originalRarity": 1.4,
+    "assets": {
+      "circleSvg": "assets/backdrops/4e689c-3b4b7a-circle.svg",
+      "squareSvg": "assets/backdrops/4e689c-3b4b7a-square.svg"
     }
   },
   {
@@ -5657,29 +5680,6 @@ export const backdrops = [
     "assets": {
       "circleSvg": "assets/backdrops/bf9b47-8d7739-circle.svg",
       "squareSvg": "assets/backdrops/bf9b47-8d7739-square.svg"
-    }
-  },
-  {
-    "name": "Marine Blue",
-    "backdropId": 60,
-    "customEmojiId": "5375439277918288314",
-    "centerColor": 5138588,
-    "edgeColor": 3885946,
-    "patternColor": 67617,
-    "textColor": 12307442,
-    "hex": {
-      "centerColor": "#4e689c",
-      "edgeColor": "#3b4b7a",
-      "patternColor": "#010821",
-      "textColor": "#bbcbf2"
-    },
-    "rarityPermille": 16,
-    "originalRarityPermille": 14,
-    "rarity": 1.6,
-    "originalRarity": 1.4,
-    "assets": {
-      "circleSvg": "assets/backdrops/4e689c-3b4b7a-circle.svg",
-      "squareSvg": "assets/backdrops/4e689c-3b4b7a-square.svg"
     }
   },
   {
@@ -6018,9 +6018,9 @@ export const backdrops = [
       "patternColor": "#030a18",
       "textColor": "#bfcce0"
     },
-    "rarityPermille": 19,
+    "rarityPermille": 20,
     "originalRarityPermille": 18,
-    "rarity": 1.9,
+    "rarity": 2,
     "originalRarity": 1.8,
     "assets": {
       "circleSvg": "assets/backdrops/5c6985-354057-circle.svg",

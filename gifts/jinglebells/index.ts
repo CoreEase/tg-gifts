@@ -1150,18 +1150,6 @@ export const models = [
     }
   },
   {
-    "name": "Santa Hat",
-    "customEmojiId": "5247137592490617935",
-    "rarityPermille": 7,
-    "originalRarityPermille": 9,
-    "rarity": 0.7,
-    "originalRarity": 0.9,
-    "assets": {
-      "svg": "gifts/jinglebells/assets/models/santa-hat.svg",
-      "tgs": "gifts/jinglebells/assets/models/santa-hat.tgs"
-    }
-  },
-  {
     "name": "Silver Bells",
     "customEmojiId": "5249232260925777852",
     "rarityPermille": 7,
@@ -1255,6 +1243,18 @@ export const models = [
     "assets": {
       "svg": "gifts/jinglebells/assets/models/purple-horns.svg",
       "tgs": "gifts/jinglebells/assets/models/purple-horns.tgs"
+    }
+  },
+  {
+    "name": "Santa Hat",
+    "customEmojiId": "5247137592490617935",
+    "rarityPermille": 8,
+    "originalRarityPermille": 9,
+    "rarity": 0.8,
+    "originalRarity": 0.9,
+    "assets": {
+      "svg": "gifts/jinglebells/assets/models/santa-hat.svg",
+      "tgs": "gifts/jinglebells/assets/models/santa-hat.tgs"
     }
   },
   {
@@ -1378,18 +1378,6 @@ export const models = [
     }
   },
   {
-    "name": "Golden Cane",
-    "customEmojiId": "5246789571290624648",
-    "rarityPermille": 11,
-    "originalRarityPermille": 13,
-    "rarity": 1.1,
-    "originalRarity": 1.3,
-    "assets": {
-      "svg": "gifts/jinglebells/assets/models/golden-cane.svg",
-      "tgs": "gifts/jinglebells/assets/models/golden-cane.tgs"
-    }
-  },
-  {
     "name": "Lothlorien",
     "customEmojiId": "5249355788480176924",
     "rarityPermille": 11,
@@ -1474,6 +1462,18 @@ export const models = [
     }
   },
   {
+    "name": "Golden Cane",
+    "customEmojiId": "5246789571290624648",
+    "rarityPermille": 12,
+    "originalRarityPermille": 13,
+    "rarity": 1.2,
+    "originalRarity": 1.3,
+    "assets": {
+      "svg": "gifts/jinglebells/assets/models/golden-cane.svg",
+      "tgs": "gifts/jinglebells/assets/models/golden-cane.tgs"
+    }
+  },
+  {
     "name": "Inner Glow",
     "customEmojiId": "5249175971084393808",
     "rarityPermille": 12,
@@ -1555,6 +1555,18 @@ export const models = [
     "assets": {
       "svg": "gifts/jinglebells/assets/models/purple-ring.svg",
       "tgs": "gifts/jinglebells/assets/models/purple-ring.tgs"
+    }
+  },
+  {
+    "name": "Rainforest",
+    "customEmojiId": "5249416338929113764",
+    "rarityPermille": 12,
+    "originalRarityPermille": 14,
+    "rarity": 1.2,
+    "originalRarity": 1.4,
+    "assets": {
+      "svg": "gifts/jinglebells/assets/models/rainforest.svg",
+      "tgs": "gifts/jinglebells/assets/models/rainforest.tgs"
     }
   },
   {
@@ -1735,18 +1747,6 @@ export const models = [
     "assets": {
       "svg": "gifts/jinglebells/assets/models/pink-pearl.svg",
       "tgs": "gifts/jinglebells/assets/models/pink-pearl.tgs"
-    }
-  },
-  {
-    "name": "Rainforest",
-    "customEmojiId": "5249416338929113764",
-    "rarityPermille": 13,
-    "originalRarityPermille": 14,
-    "rarity": 1.3,
-    "originalRarity": 1.4,
-    "assets": {
-      "svg": "gifts/jinglebells/assets/models/rainforest.svg",
-      "tgs": "gifts/jinglebells/assets/models/rainforest.tgs"
     }
   },
   {
@@ -2237,17 +2237,6 @@ export const patterns = [
     "originalRarity": 0.2,
     "assets": {
       "png": "gifts/jinglebells/assets/patterns/croissant.png"
-    }
-  },
-  {
-    "name": "Crown",
-    "customEmojiId": "5199763085308495651",
-    "rarityPermille": 2,
-    "originalRarityPermille": 2,
-    "rarity": 0.2,
-    "originalRarity": 0.2,
-    "assets": {
-      "png": "gifts/jinglebells/assets/patterns/crown.png"
     }
   },
   {
@@ -3021,6 +3010,17 @@ export const patterns = [
     }
   },
   {
+    "name": "Crown",
+    "customEmojiId": "5199763085308495651",
+    "rarityPermille": 3,
+    "originalRarityPermille": 2,
+    "rarity": 0.3,
+    "originalRarity": 0.2,
+    "assets": {
+      "png": "gifts/jinglebells/assets/patterns/crown.png"
+    }
+  },
+  {
     "name": "Christmas Tree",
     "customEmojiId": "5201690116875126303",
     "rarityPermille": 15,
@@ -3241,17 +3241,6 @@ export const patterns = [
     }
   },
   {
-    "name": "Ice Pop",
-    "customEmojiId": "5202206762786127395",
-    "rarityPermille": 23,
-    "originalRarityPermille": 24,
-    "rarity": 2.3,
-    "originalRarity": 2.4,
-    "assets": {
-      "png": "gifts/jinglebells/assets/patterns/ice-pop.png"
-    }
-  },
-  {
     "name": "Mistletoe",
     "customEmojiId": "5199936279864708293",
     "rarityPermille": 23,
@@ -3370,6 +3359,17 @@ export const patterns = [
     "originalRarity": 2.4,
     "assets": {
       "png": "gifts/jinglebells/assets/patterns/hot-drink.png"
+    }
+  },
+  {
+    "name": "Ice Pop",
+    "customEmojiId": "5202206762786127395",
+    "rarityPermille": 24,
+    "originalRarityPermille": 24,
+    "rarity": 2.4,
+    "originalRarity": 2.4,
+    "assets": {
+      "png": "gifts/jinglebells/assets/patterns/ice-pop.png"
     }
   },
   {

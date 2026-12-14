@@ -900,28 +900,6 @@
     },
     {
       "type": "model",
-      "slug": "hannibal",
-      "name": "Hannibal",
-      "customEmojiId": "5418010027388613296",
-      "rarityPermille": 2,
-      "originalRarityPermille": 2,
-      "rarity": 0.2,
-      "originalRarity": 0.2,
-      "gift": {
-        "slug": "mythmask",
-        "name": "Myth Mask",
-        "id": "5775966332847654507"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/hannibal.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/hannibal.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/hannibal.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/hannibal.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/hannibal.json"
-    },
-    {
-      "type": "model",
       "slug": "iron-maiden",
       "name": "Iron Maiden",
       "customEmojiId": "5417949747522611962",
@@ -1183,6 +1161,28 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/first-dog.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/first-dog.json"
+    },
+    {
+      "type": "model",
+      "slug": "hannibal",
+      "name": "Hannibal",
+      "customEmojiId": "5418010027388613296",
+      "rarityPermille": 3,
+      "originalRarityPermille": 2,
+      "rarity": 0.3,
+      "originalRarity": 0.2,
+      "gift": {
+        "slug": "mythmask",
+        "name": "Myth Mask",
+        "id": "5775966332847654507"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/hannibal.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/hannibal.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/hannibal.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/hannibal.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/hannibal.json"
     },
     {
       "type": "model",
@@ -1692,6 +1692,28 @@
     },
     {
       "type": "model",
+      "slug": "immortal",
+      "name": "Immortal",
+      "customEmojiId": "5418117697923756214",
+      "rarityPermille": 8,
+      "originalRarityPermille": 10,
+      "rarity": 0.8,
+      "originalRarity": 1,
+      "gift": {
+        "slug": "mythmask",
+        "name": "Myth Mask",
+        "id": "5775966332847654507"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/immortal.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/immortal.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/immortal.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/immortal.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/immortal.json"
+    },
+    {
+      "type": "model",
       "slug": "liquid-metal",
       "name": "Liquid Metal",
       "customEmojiId": "5427204160799941505",
@@ -1890,28 +1912,6 @@
     },
     {
       "type": "model",
-      "slug": "immortal",
-      "name": "Immortal",
-      "customEmojiId": "5418117697923756214",
-      "rarityPermille": 9,
-      "originalRarityPermille": 10,
-      "rarity": 0.9,
-      "originalRarity": 1,
-      "gift": {
-        "slug": "mythmask",
-        "name": "Myth Mask",
-        "id": "5775966332847654507"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/immortal.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/immortal.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/immortal.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/immortal.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/immortal.json"
-    },
-    {
-      "type": "model",
       "slug": "lunar-rabbit",
       "name": "Lunar Rabbit",
       "customEmojiId": "5418218771389129423",
@@ -1997,6 +1997,28 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/pink-crush.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/pink-crush.json"
+    },
+    {
+      "type": "model",
+      "slug": "tiki-mana",
+      "name": "Tiki Mana",
+      "customEmojiId": "5417979326962378353",
+      "rarityPermille": 9,
+      "originalRarityPermille": 15,
+      "rarity": 0.9,
+      "originalRarity": 1.5,
+      "gift": {
+        "slug": "mythmask",
+        "name": "Myth Mask",
+        "id": "5775966332847654507"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tiki-mana.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tiki-mana.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tiki-mana.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tiki-mana.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/tiki-mana.json"
     },
     {
       "type": "model",
@@ -2154,28 +2176,6 @@
     },
     {
       "type": "model",
-      "slug": "tiki-mana",
-      "name": "Tiki Mana",
-      "customEmojiId": "5417979326962378353",
-      "rarityPermille": 10,
-      "originalRarityPermille": 15,
-      "rarity": 1,
-      "originalRarity": 1.5,
-      "gift": {
-        "slug": "mythmask",
-        "name": "Myth Mask",
-        "id": "5775966332847654507"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tiki-mana.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tiki-mana.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tiki-mana.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tiki-mana.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/tiki-mana.json"
-    },
-    {
-      "type": "model",
       "slug": "tragic-muse",
       "name": "Tragic Muse",
       "customEmojiId": "5417856894624639316",
@@ -2239,6 +2239,50 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/brick-face.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/brick-face.json"
+    },
+    {
+      "type": "model",
+      "slug": "deep-one",
+      "name": "Deep One",
+      "customEmojiId": "5418163499454999582",
+      "rarityPermille": 11,
+      "originalRarityPermille": 15,
+      "rarity": 1.1,
+      "originalRarity": 1.5,
+      "gift": {
+        "slug": "mythmask",
+        "name": "Myth Mask",
+        "id": "5775966332847654507"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/deep-one.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/deep-one.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/deep-one.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/deep-one.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/deep-one.json"
+    },
+    {
+      "type": "model",
+      "slug": "evil-genius",
+      "name": "Evil Genius",
+      "customEmojiId": "5418294165245045980",
+      "rarityPermille": 11,
+      "originalRarityPermille": 15,
+      "rarity": 1.1,
+      "originalRarity": 1.5,
+      "gift": {
+        "slug": "mythmask",
+        "name": "Myth Mask",
+        "id": "5775966332847654507"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/evil-genius.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/evil-genius.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/evil-genius.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/evil-genius.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/evil-genius.json"
     },
     {
       "type": "model",
@@ -2374,50 +2418,6 @@
     },
     {
       "type": "model",
-      "slug": "deep-one",
-      "name": "Deep One",
-      "customEmojiId": "5418163499454999582",
-      "rarityPermille": 12,
-      "originalRarityPermille": 15,
-      "rarity": 1.2,
-      "originalRarity": 1.5,
-      "gift": {
-        "slug": "mythmask",
-        "name": "Myth Mask",
-        "id": "5775966332847654507"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/deep-one.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/deep-one.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/deep-one.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/deep-one.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/deep-one.json"
-    },
-    {
-      "type": "model",
-      "slug": "evil-genius",
-      "name": "Evil Genius",
-      "customEmojiId": "5418294165245045980",
-      "rarityPermille": 12,
-      "originalRarityPermille": 15,
-      "rarity": 1.2,
-      "originalRarity": 1.5,
-      "gift": {
-        "slug": "mythmask",
-        "name": "Myth Mask",
-        "id": "5775966332847654507"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/evil-genius.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/evil-genius.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/evil-genius.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/evil-genius.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/evil-genius.json"
-    },
-    {
-      "type": "model",
       "slug": "ghostface",
       "name": "Ghostface",
       "customEmojiId": "5418269546492504662",
@@ -2550,6 +2550,28 @@
     },
     {
       "type": "model",
+      "slug": "tribal-warrior",
+      "name": "Tribal Warrior",
+      "customEmojiId": "5418029354741441009",
+      "rarityPermille": 12,
+      "originalRarityPermille": 20,
+      "rarity": 1.2,
+      "originalRarity": 2,
+      "gift": {
+        "slug": "mythmask",
+        "name": "Myth Mask",
+        "id": "5775966332847654507"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tribal-warrior.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tribal-warrior.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tribal-warrior.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tribal-warrior.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/tribal-warrior.json"
+    },
+    {
+      "type": "model",
       "slug": "uni-dream",
       "name": "Uni Dream",
       "customEmojiId": "5417918626189586445",
@@ -2569,6 +2591,28 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/uni-dream.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/uni-dream.json"
+    },
+    {
+      "type": "model",
+      "slug": "wild-stallion",
+      "name": "Wild Stallion",
+      "customEmojiId": "5418294783720334580",
+      "rarityPermille": 12,
+      "originalRarityPermille": 15,
+      "rarity": 1.2,
+      "originalRarity": 1.5,
+      "gift": {
+        "slug": "mythmask",
+        "name": "Myth Mask",
+        "id": "5775966332847654507"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/wild-stallion.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/wild-stallion.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/wild-stallion.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/wild-stallion.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/wild-stallion.json"
     },
     {
       "type": "model",
@@ -2682,50 +2726,6 @@
     },
     {
       "type": "model",
-      "slug": "tribal-warrior",
-      "name": "Tribal Warrior",
-      "customEmojiId": "5418029354741441009",
-      "rarityPermille": 13,
-      "originalRarityPermille": 20,
-      "rarity": 1.3,
-      "originalRarity": 2,
-      "gift": {
-        "slug": "mythmask",
-        "name": "Myth Mask",
-        "id": "5775966332847654507"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tribal-warrior.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tribal-warrior.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tribal-warrior.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/tribal-warrior.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/tribal-warrior.json"
-    },
-    {
-      "type": "model",
-      "slug": "wild-stallion",
-      "name": "Wild Stallion",
-      "customEmojiId": "5418294783720334580",
-      "rarityPermille": 13,
-      "originalRarityPermille": 15,
-      "rarity": 1.3,
-      "originalRarity": 1.5,
-      "gift": {
-        "slug": "mythmask",
-        "name": "Myth Mask",
-        "id": "5775966332847654507"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/wild-stallion.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/wild-stallion.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/wild-stallion.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/wild-stallion.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/wild-stallion.json"
-    },
-    {
-      "type": "model",
       "slug": "witch-king",
       "name": "Witch King",
       "customEmojiId": "5418280009032841169",
@@ -2836,6 +2836,28 @@
     },
     {
       "type": "model",
+      "slug": "cyber-knight",
+      "name": "Cyber Knight",
+      "customEmojiId": "5417846402019536261",
+      "rarityPermille": 16,
+      "originalRarityPermille": 20,
+      "rarity": 1.6,
+      "originalRarity": 2,
+      "gift": {
+        "slug": "mythmask",
+        "name": "Myth Mask",
+        "id": "5775966332847654507"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/cyber-knight.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/cyber-knight.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/cyber-knight.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/cyber-knight.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/cyber-knight.json"
+    },
+    {
+      "type": "model",
       "slug": "soft-bloom",
       "name": "Soft Bloom",
       "customEmojiId": "5418006780393336123",
@@ -2855,28 +2877,6 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/soft-bloom.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/soft-bloom.json"
-    },
-    {
-      "type": "model",
-      "slug": "cyber-knight",
-      "name": "Cyber Knight",
-      "customEmojiId": "5417846402019536261",
-      "rarityPermille": 17,
-      "originalRarityPermille": 20,
-      "rarity": 1.7,
-      "originalRarity": 2,
-      "gift": {
-        "slug": "mythmask",
-        "name": "Myth Mask",
-        "id": "5775966332847654507"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/cyber-knight.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/cyber-knight.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/cyber-knight.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/mythmask/assets/models/cyber-knight.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/mythmask/models/cyber-knight.json"
     },
     {
       "type": "model",
@@ -2971,9 +2971,9 @@
       "slug": "red-oni",
       "name": "Red Oni",
       "customEmojiId": "5418375082428900987",
-      "rarityPermille": 18,
+      "rarityPermille": 19,
       "originalRarityPermille": 20,
-      "rarity": 1.8,
+      "rarity": 1.9,
       "originalRarity": 2,
       "gift": {
         "slug": "mythmask",

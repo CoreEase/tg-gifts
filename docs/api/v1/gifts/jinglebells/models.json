@@ -2036,28 +2036,6 @@
     },
     {
       "type": "model",
-      "slug": "santa-hat",
-      "name": "Santa Hat",
-      "customEmojiId": "5247137592490617935",
-      "rarityPermille": 7,
-      "originalRarityPermille": 9,
-      "rarity": 0.7,
-      "originalRarity": 0.9,
-      "gift": {
-        "slug": "jinglebells",
-        "name": "Jingle Bells",
-        "id": "6001473264306619020"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/santa-hat.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/santa-hat.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/santa-hat.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/santa-hat.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/santa-hat.json"
-    },
-    {
-      "type": "model",
       "slug": "silver-bells",
       "name": "Silver Bells",
       "customEmojiId": "5249232260925777852",
@@ -2231,6 +2209,28 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/purple-horns.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/purple-horns.json"
+    },
+    {
+      "type": "model",
+      "slug": "santa-hat",
+      "name": "Santa Hat",
+      "customEmojiId": "5247137592490617935",
+      "rarityPermille": 8,
+      "originalRarityPermille": 9,
+      "rarity": 0.8,
+      "originalRarity": 0.9,
+      "gift": {
+        "slug": "jinglebells",
+        "name": "Jingle Bells",
+        "id": "6001473264306619020"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/santa-hat.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/santa-hat.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/santa-hat.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/santa-hat.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/santa-hat.json"
     },
     {
       "type": "model",
@@ -2454,28 +2454,6 @@
     },
     {
       "type": "model",
-      "slug": "golden-cane",
-      "name": "Golden Cane",
-      "customEmojiId": "5246789571290624648",
-      "rarityPermille": 11,
-      "originalRarityPermille": 13,
-      "rarity": 1.1,
-      "originalRarity": 1.3,
-      "gift": {
-        "slug": "jinglebells",
-        "name": "Jingle Bells",
-        "id": "6001473264306619020"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/golden-cane.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/golden-cane.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/golden-cane.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/golden-cane.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/golden-cane.json"
-    },
-    {
-      "type": "model",
       "slug": "lothlorien",
       "name": "Lothlorien",
       "customEmojiId": "5249355788480176924",
@@ -2630,6 +2608,28 @@
     },
     {
       "type": "model",
+      "slug": "golden-cane",
+      "name": "Golden Cane",
+      "customEmojiId": "5246789571290624648",
+      "rarityPermille": 12,
+      "originalRarityPermille": 13,
+      "rarity": 1.2,
+      "originalRarity": 1.3,
+      "gift": {
+        "slug": "jinglebells",
+        "name": "Jingle Bells",
+        "id": "6001473264306619020"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/golden-cane.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/golden-cane.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/golden-cane.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/golden-cane.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/golden-cane.json"
+    },
+    {
+      "type": "model",
       "slug": "inner-glow",
       "name": "Inner Glow",
       "customEmojiId": "5249175971084393808",
@@ -2781,6 +2781,28 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/purple-ring.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/purple-ring.json"
+    },
+    {
+      "type": "model",
+      "slug": "rainforest",
+      "name": "Rainforest",
+      "customEmojiId": "5249416338929113764",
+      "rarityPermille": 12,
+      "originalRarityPermille": 14,
+      "rarity": 1.2,
+      "originalRarity": 1.4,
+      "gift": {
+        "slug": "jinglebells",
+        "name": "Jingle Bells",
+        "id": "6001473264306619020"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/rainforest.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/rainforest.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/rainforest.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/rainforest.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/rainforest.json"
     },
     {
       "type": "model",
@@ -3111,28 +3133,6 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/pink-pearl.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/pink-pearl.json"
-    },
-    {
-      "type": "model",
-      "slug": "rainforest",
-      "name": "Rainforest",
-      "customEmojiId": "5249416338929113764",
-      "rarityPermille": 13,
-      "originalRarityPermille": 14,
-      "rarity": 1.3,
-      "originalRarity": 1.4,
-      "gift": {
-        "slug": "jinglebells",
-        "name": "Jingle Bells",
-        "id": "6001473264306619020"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/rainforest.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/rainforest.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/rainforest.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/jinglebells/assets/models/rainforest.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/jinglebells/models/rainforest.json"
     },
     {
       "type": "model",

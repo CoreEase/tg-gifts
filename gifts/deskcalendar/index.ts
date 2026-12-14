@@ -1678,6 +1678,18 @@ export const models = [
     }
   },
   {
+    "name": "Lilac Black",
+    "customEmojiId": "5249464116145316328",
+    "rarityPermille": 13,
+    "originalRarityPermille": 15,
+    "rarity": 1.3,
+    "originalRarity": 1.5,
+    "assets": {
+      "svg": "gifts/deskcalendar/assets/models/lilac-black.svg",
+      "tgs": "gifts/deskcalendar/assets/models/lilac-black.tgs"
+    }
+  },
+  {
     "name": "Magic Flow",
     "customEmojiId": "5247097786733717628",
     "rarityPermille": 13,
@@ -1939,18 +1951,6 @@ export const models = [
     "assets": {
       "svg": "gifts/deskcalendar/assets/models/lavendays.svg",
       "tgs": "gifts/deskcalendar/assets/models/lavendays.tgs"
-    }
-  },
-  {
-    "name": "Lilac Black",
-    "customEmojiId": "5249464116145316328",
-    "rarityPermille": 14,
-    "originalRarityPermille": 15,
-    "rarity": 1.4,
-    "originalRarity": 1.5,
-    "assets": {
-      "svg": "gifts/deskcalendar/assets/models/lilac-black.svg",
-      "tgs": "gifts/deskcalendar/assets/models/lilac-black.tgs"
     }
   },
   {
@@ -5353,6 +5353,29 @@ export const backdrops = [
     }
   },
   {
+    "name": "Midnight Blue",
+    "backdropId": 48,
+    "customEmojiId": "5375050733701852215",
+    "centerColor": 6056325,
+    "edgeColor": 3489879,
+    "patternColor": 199192,
+    "textColor": 12569824,
+    "hex": {
+      "centerColor": "#5c6985",
+      "edgeColor": "#354057",
+      "patternColor": "#030a18",
+      "textColor": "#bfcce0"
+    },
+    "rarityPermille": 15,
+    "originalRarityPermille": 15,
+    "rarity": 1.5,
+    "originalRarity": 1.5,
+    "assets": {
+      "circleSvg": "assets/backdrops/5c6985-354057-circle.svg",
+      "squareSvg": "assets/backdrops/5c6985-354057-square.svg"
+    }
+  },
+  {
     "name": "Mint Green",
     "backdropId": 14,
     "customEmojiId": "5375453017518666054",
@@ -5488,29 +5511,6 @@ export const backdrops = [
     "assets": {
       "circleSvg": "assets/backdrops/bf9b47-8d7739-circle.svg",
       "squareSvg": "assets/backdrops/bf9b47-8d7739-square.svg"
-    }
-  },
-  {
-    "name": "Midnight Blue",
-    "backdropId": 48,
-    "customEmojiId": "5375050733701852215",
-    "centerColor": 6056325,
-    "edgeColor": 3489879,
-    "patternColor": 199192,
-    "textColor": 12569824,
-    "hex": {
-      "centerColor": "#5c6985",
-      "edgeColor": "#354057",
-      "patternColor": "#030a18",
-      "textColor": "#bfcce0"
-    },
-    "rarityPermille": 16,
-    "originalRarityPermille": 15,
-    "rarity": 1.6,
-    "originalRarity": 1.5,
-    "assets": {
-      "circleSvg": "assets/backdrops/5c6985-354057-circle.svg",
-      "squareSvg": "assets/backdrops/5c6985-354057-square.svg"
     }
   },
   {

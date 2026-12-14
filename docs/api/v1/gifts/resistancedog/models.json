@@ -1710,28 +1710,6 @@
     },
     {
       "type": "model",
-      "slug": "tiger",
-      "name": "Tiger",
-      "customEmojiId": "5354812920817562547",
-      "rarityPermille": 8,
-      "originalRarityPermille": 12,
-      "rarity": 0.8,
-      "originalRarity": 1.2,
-      "gift": {
-        "slug": "resistancedog",
-        "name": "Resistance Dog",
-        "id": "5832279504491381684"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/tiger.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/tiger.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/tiger.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/tiger.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/models/tiger.json"
-    },
-    {
-      "type": "model",
       "slug": "valhalla",
       "name": "Valhalla",
       "customEmojiId": "5357359080509846036",
@@ -1842,6 +1820,28 @@
     },
     {
       "type": "model",
+      "slug": "mad-dog",
+      "name": "Mad Dog",
+      "customEmojiId": "5357045294494167237",
+      "rarityPermille": 9,
+      "originalRarityPermille": 14,
+      "rarity": 0.9,
+      "originalRarity": 1.4,
+      "gift": {
+        "slug": "resistancedog",
+        "name": "Resistance Dog",
+        "id": "5832279504491381684"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/mad-dog.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/mad-dog.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/mad-dog.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/mad-dog.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/models/mad-dog.json"
+    },
+    {
+      "type": "model",
       "slug": "road-devil",
       "name": "Road Devil",
       "customEmojiId": "5357551950311238216",
@@ -1905,6 +1905,28 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/squid-guard.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/models/squid-guard.json"
+    },
+    {
+      "type": "model",
+      "slug": "tiger",
+      "name": "Tiger",
+      "customEmojiId": "5354812920817562547",
+      "rarityPermille": 9,
+      "originalRarityPermille": 12,
+      "rarity": 0.9,
+      "originalRarity": 1.2,
+      "gift": {
+        "slug": "resistancedog",
+        "name": "Resistance Dog",
+        "id": "5832279504491381684"
+      },
+      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/tiger.svg",
+      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/tiger.tgs",
+      "assets": {
+        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/tiger.svg",
+        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/tiger.tgs"
+      },
+      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/models/tiger.json"
     },
     {
       "type": "model",
@@ -2015,28 +2037,6 @@
         "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/desert-camo.tgs"
       },
       "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/models/desert-camo.json"
-    },
-    {
-      "type": "model",
-      "slug": "mad-dog",
-      "name": "Mad Dog",
-      "customEmojiId": "5357045294494167237",
-      "rarityPermille": 10,
-      "originalRarityPermille": 14,
-      "rarity": 1,
-      "originalRarity": 1.4,
-      "gift": {
-        "slug": "resistancedog",
-        "name": "Resistance Dog",
-        "id": "5832279504491381684"
-      },
-      "imageUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/mad-dog.svg",
-      "animationUrl": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/mad-dog.tgs",
-      "assets": {
-        "svg": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/mad-dog.svg",
-        "tgs": "https://raw.githubusercontent.com/CoreEase/tg-gifts/main/gifts/resistancedog/assets/models/mad-dog.tgs"
-      },
-      "url": "https://CoreEase.github.io/tg-gifts/api/v1/gifts/resistancedog/models/mad-dog.json"
     },
     {
       "type": "model",
